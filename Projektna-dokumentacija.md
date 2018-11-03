@@ -9,3 +9,14 @@
 * [8. Ponuda naručitelju](https://github.com/foivz/r18010/wiki/Projektna-dokumentacija#8-ponuda-naručitelju)
 * [9. Metrike provedbe i ključni pokazatelji uspjeha](https://github.com/foivz/r18010/wiki/Projektna-dokumentacija#9-metrike-provedbe-i-ključni-pokazatelji-uspjeha)
 * [10. Podaci o provedbi projekta](https://github.com/foivz/r18010/wiki/Projektna-dokumentacija#10-podaci-o-provedbi-projekta)
+
+## 1. O projektu
+## 2. Projektni tim i zaduženja
+## 3. Metodika razvoja softvera
+## 4. Alati za izradu projekta
+## 5. Izrada projektnog plana
+## 6. Resursi
+## 7. Troškovi
+## 8. Ponuda naručitelju
+## 9. Metrike provedbe i ključni pokazatelji uspjeha
+## 10. Podaci o provedbi projekta
