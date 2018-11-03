@@ -1,5 +1,5 @@
 ## Sadržaj
-[1. O projektu](https://github.com/foivz/r18010/wiki/Projektna-dokumentacija#1-o-projektu)
+* [1. O projektu](https://github.com/foivz/r18010/wiki/Projektna-dokumentacija#1-o-projektu)
 * [2. Projektni tim i zaduženja](https://github.com/foivz/r18010/wiki/Projektna-dokumentacija#2-projektni-tim-i-zaduženja)
 * [3. Metodika razvoja softvera](https://github.com/foivz/r18010/wiki/Projektna-dokumentacija#3-metodika-razvoja-softvera)
 * [4. Alati za izradu projekta](https://github.com/foivz/r18010/wiki/Projektna-dokumentacija#4-alati-za-izradu-projekta)
