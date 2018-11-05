@@ -44,7 +44,15 @@ Korisnik bi imao mogućnosti:
 
 ## Izrada projektnog plana
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Projekt radimo po "Scrum" procesu, projektni plan biti će gotov u potpunosti kada će biti napravljen plan za zadnji sprint. Nakon svakog planiranja sprinta, isti će biti objavljen u dokumentaciji. 
+
+* Sprint 1
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/Trello_sprint1.png">
+</figure>
+<p align="center"><i>Slika 1. Prikaz studenta i zaduženja za prvi sprint</i><p>
+ 
+<p align="justify"> </p>
 
 ## Resursi
 
