@@ -28,11 +28,15 @@ Korisnik bi imao mogućnosti:
 </figure>
 <p align="center"><i>Slika 1. Prikaz studenta i zaduženja za prvi sprint</i><p>
 
-<p align="justify">  </p>
 
 ## Metodika razvoja softvera
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+<p align="justify"> U opisu aplikacije, navedene su osnovne funkcionalnosti iste, te kako su nam zahtjevi aplikacije poznati, odlučili smo se koristiti vodopadni model razvoja softvera. Rezultat svake faze vodopadnog modela upravo je jedan ili više dokument. U prvoj fazi, koja je faza specifikacije, izrađujemo dokument pod nazivom „Projektna dokumentacija“. U fazi dizajna, izrađuje se dokument pod nazivom „Tehnička dokumentacija“. Kako radimo po sprintevima, dokumenti će se kroz cijeli razvoj projekta nadograđivati. Ono što je važno naglasiti upravo je to da se kod vodopadnog modela u svakoj fazi koriste informacije koje su prethodile istoj. </p>
+
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/Metodika%20razvoja.png">
+</figure>
+<p align="center"><i>Slika 2. Slika 1. Prikaz vodopadnog modela prema I.Sommerville</i><p>
 
 ## Alati za izradu projekta
 
