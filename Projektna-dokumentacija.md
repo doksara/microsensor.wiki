@@ -49,13 +49,18 @@ Projekt radimo po "Scrum" procesu, projektni plan biti će gotov u potpunosti ka
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/Trello_sprint1.png">
 </figure>
-<p align="center"><i>Slika 1. Prikaz studenta i zaduženja za prvi sprint</i><p>
+<p align="center"><i>Slika 3. Prikaz studenta i zaduženja za prvi sprint</i><p>
  
 <p align="justify"> Svaki sprint traje po 2 tjedna, a u prvom sprintu podjelili smo sljedeće zadatke: zadatak izrade Mock-up-a aplikacije imao je Ivan Jurčić, Martin Arežina imao je zadatak implementirati skripte za rad s bazom podataka te kreirati bazu podataka, Filip Belinić za zadatak je imao izraditi projektnu dokumentaciju i dio tehničke dokumentacije, Darjan Baričević i Martin Arežina imaju zadatak izraditi funkcionalnost prijave korisnika u aplikaciju, a Danko Bukovac za zadatak ima implementaciju "Retrofita" za komuniciranje sa web servisima.  </p>
 
 ## Resursi
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+<p align="justify"> Kako bi projekt kvalitetno i u potpunosti izradili, potrebni su nam određeni resursi. Resursi mogu biti ljudski i materijalni. Od ljudskih postoje pet resursa, od materijalnih 7 resursa. Na sljedećoj slici je popis svih resursa koji će biti korišteni za izradu projekta.  </p>
+
+<figure>
+  <img src="">
+</figure>
+<p align="center"><i>Slika 4. Prikaz resursa</i><p>
 
 ## Troškovi
 
