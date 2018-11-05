@@ -25,8 +25,8 @@ Korisnik bi imao mogućnosti:
 <p align="justify"> Projektni tim sastoji se od pet studenata:Martin Arežina, Filip Belinić, Darjan Baričević, Danko Bukovac i Ivan Jurčić. Svaki student ima određena zaduženja, a ona se razlikuju po svakom sprintu. Na navedenoj slici biti će prikazana zaduženja za prvi sprint projekta. </p>
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/Trello_sprint1.png">
-  <figcaption margin-left="200%"><br>Slika 1. <i>Prikaz studenta i zaduženja za prvi sprint</i></figcaption>
 </figure>
+<p align="center"><i>Prikaz studenta i zaduženja za prvi sprint</i><p>
 
 ## Metodika razvoja softvera
 
