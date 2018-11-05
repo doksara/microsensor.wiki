@@ -16,9 +16,9 @@ Opis domene Microsensors je ideja softverskog rješenja koji bi se koristio unut
 
 Korisnik bi imao mogućnosti:
 
-Pregled podataka u realnom vremenu
-Pregled statističkih podataka
-Prijava prisutstva na predavanju
+* Pregled podataka u realnom vremenu
+* Pregled statističkih podataka
+* Prijava prisutstva na predavanju
 
 ## Projektni tim i zaduženja
 
