@@ -22,7 +22,7 @@ Korisnik bi imao mogućnosti:
 
 ## Projektni tim i zaduženja
 
-<p align="justify"> Projektni tim sastoji se od pet studenata:Martin Arežina(MA), Filip Belinić(F), Darjan Baričević(DB), Danko Bukovac(D) i Ivan Jurčić(IJ). Svaki student ima određena zaduženja, a ona se razlikuju po svakom sprintu. Na navedenoj slici biti će prikazana zaduženja za prvi sprint projekta. Za prvi sprint dogovorena funkcionalna cjelina biti će prijava studenta. </p>
+<p align="justify"> Projektni tim sastoji se od pet studenata:Martin Arežina (MA), Filip Belinić (F), Darjan Baričević (DB), Danko Bukovac (D) i Ivan Jurčić (IJ). Svaki student ima određena zaduženja, a ona se razlikuju po svakom sprintu. Na navedenoj slici biti će prikazana zaduženja za prvi sprint projekta. Za prvi sprint dogovorena funkcionalna cjelina biti će prijava studenta. </p>
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/Trello_sprint1.png">
 </figure>
