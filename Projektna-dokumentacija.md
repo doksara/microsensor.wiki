@@ -40,7 +40,7 @@ Korisnik bi imao mogućnosti:
 
 ## Alati za izradu projekta
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+<p align="justify">Kod izrade projekta koristit ćemo sustav za verzioniranje pod nazivom Github, uz pomoć SourceTree sustava koji olakšava verzioniranje samog projekta kojeg postavljamo na Github. Za izradu dokumentacije koristit ćemo Microsoft Office i Trello. Za rad sa bazom podataka koristit ćemo MySQL Workbench. Za izradu dijagrama koristit ćemo Visual Paradigm Community Edition, a realizacija same aplikacije biti će u Android Studiu. Kako bi pomnije dočarali sustav prije nego ga počnemo modelirati, dizajnirali smo Mock-up aplikacije u programu pod nazivom Marvel. </p>
 
 ## Izrada projektnog plana
 
