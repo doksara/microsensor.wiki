@@ -22,12 +22,13 @@ Korisnik bi imao mogućnosti:
 
 ## Projektni tim i zaduženja
 
-<p align="justify"> Projektni tim sastoji se od pet studenata:Martin Arežina, Filip Belinić, Darjan Baričević, Danko Bukovac i Ivan Jurčić. Svaki student ima određena zaduženja, a ona se razlikuju po svakom sprintu. Na navedenoj slici biti će prikazana zaduženja za prvi sprint projekta. </p>
+<p align="justify"> Projektni tim sastoji se od pet studenata:Martin Arežina(MA), Filip Belinić(F), Darjan Baričević(DB), Danko Bukovac(D) i Ivan Jurčić(IJ). Svaki student ima određena zaduženja, a ona se razlikuju po svakom sprintu. Na navedenoj slici biti će prikazana zaduženja za prvi sprint projekta. Za prvi sprint dogovorena funkcionalna cjelina biti će prijava studenta. </p>
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/Trello_sprint1.png">
 </figure>
 <p align="center"><i>Slika 1. Prikaz studenta i zaduženja za prvi sprint</i><p>
 
+<p align="justify">  </p>
 ## Metodika razvoja softvera
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
