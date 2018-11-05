@@ -7,8 +7,7 @@
 * [Resursi](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#resursi)
 * [Troškovi](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#tro%C5%A1kovi)
 * [Ponuda naručitelju](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#ponuda-naru%C4%8Ditelju)
-* [Metrike provedbe i ključni pokazatelji uspjeha](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#metrike-provedbe-i-klju%C4%8Dni-pokazatelji-uspjeha)
-* [Podaci o provedbi projekta](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#podaci-o-provedbi-projekta)
+
 
 ## O projektu
 
@@ -52,7 +51,7 @@ Projekt radimo po "Scrum" procesu, projektni plan biti će gotov u potpunosti ka
 </figure>
 <p align="center"><i>Slika 1. Prikaz studenta i zaduženja za prvi sprint</i><p>
  
-<p align="justify"> </p>
+<p align="justify"> Svaki sprint traje po 2 tjedna, a u prvom sprintu podjelili smo sljedeće zadatke: zadatak izrade Mock-up-a aplikacije imao je Ivan Jurčić, Martin Arežina imao je zadatak implementirati skripte za rad s bazom podataka te kreirati bazu podataka, Filip Belinić za zadatak je imao izraditi projektnu dokumentaciju i dio tehničke dokumentacije, Darjan Baričević i Martin Arežina imaju zadatak izraditi funkcionalnost prijave korisnika u aplikaciju, a Danko Bukovac za zadatak ima implementaciju "Retrofita" za komuniciranje sa web servisima.  </p>
 
 ## Resursi
 
@@ -66,10 +65,3 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
-## Metrike provedbe i ključni pokazatelji uspjeha
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-
-## Podaci o provedbi projekta
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
