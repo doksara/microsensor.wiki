@@ -22,10 +22,10 @@ Korisnik bi imao mogućnosti:
 
 ## Projektni tim i zaduženja
 
-Projektni tim sastoji se od pet studenata:Martin Arežina, Filip Belinić, Darjan Baričević, Danko Bukovac i Ivan Jurčić. Svaki student ima određena zaduženja, a ona se razlikuju po svakom sprintu. Na navedenoj slici biti će prikazana zaduženja za prvi sprint projekta. 
+<p align="justify"> Projektni tim sastoji se od pet studenata:Martin Arežina, Filip Belinić, Darjan Baričević, Danko Bukovac i Ivan Jurčić. Svaki student ima određena zaduženja, a ona se razlikuju po svakom sprintu. Na navedenoj slici biti će prikazana zaduženja za prvi sprint projekta. </p>
 <figure>
   <img src="">
-  <figcaption align="center"><br>Slika 1. <i>Prikaz studenta i zaduženja za prvi sprint</i></figcaption>
+  <figcaption text-align="center"><br>Slika 1. <i>Prikaz studenta i zaduženja za prvi sprint</i></figcaption>
 </figure>
 
 ## Metodika razvoja softvera
