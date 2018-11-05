@@ -26,7 +26,7 @@ Korisnik bi imao mogućnosti:
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/Trello_sprint1.png">
 </figure>
-<p align="center"><i>Prikaz studenta i zaduženja za prvi sprint</i><p>
+<p align="center"><i>Slika 1. Prikaz studenta i zaduženja za prvi sprint</i><p>
 
 ## Metodika razvoja softvera
 
