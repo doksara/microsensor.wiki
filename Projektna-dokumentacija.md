@@ -6,7 +6,6 @@
 * [Izrada projektnog plana](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#izrada-projektnog-plana)
 * [Resursi](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#resursi)
 * [Troškovi](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#tro%C5%A1kovi)
-* [Ponuda naručitelju](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#ponuda-naru%C4%8Ditelju)
 
 
 ## O projektu
@@ -72,7 +71,4 @@ Projekt radimo po "Scrum" procesu, projektni plan biti će gotov u potpunosti ka
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
-## Ponuda naručitelju
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
