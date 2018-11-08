@@ -1,6 +1,6 @@
 ## Sadržaj
 * [O projektu](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#o-projektu)
-* [Projektni tim i zaduženja](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#projektni-tim-i-zadu%C5%BEenja)
+* [Projektni tim i metodologija](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#projektni-tim-i-metodologija)
 * [Metodika razvoja softvera](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#metodika-razvoja-softvera)
 * [Alati za izradu projekta](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#alati-za-izradu-projekta)
 * [Izrada projektnog plana](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#izrada-projektnog-plana)
