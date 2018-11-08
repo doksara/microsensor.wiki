@@ -19,7 +19,7 @@ Korisnik bi imao mogućnosti:
 * Pregled statističkih podataka
 * Prijava prisutstva na predavanju
 
-## Projektni tim i zaduženja
+## Projektni tim i metodologija
 
 <p align="justify"> Projektni tim sastoji se od pet studenata:Martin Arežina (MA), Filip Belinić (F), Darjan Baričević (DB), Danko Bukovac (D) i Ivan Jurčić (IJ). Svaki student ima određena zaduženja, a ona se razlikuju po svakom sprintu. Na navedenoj slici biti će prikazana zaduženja za prvi sprint projekta. Za prvi sprint dogovorena funkcionalna cjelina biti će prijava studenta. </p>
 <figure>
@@ -42,15 +42,6 @@ The Project Team:
 * Filip Belinić
 * Darjan Baričević
 
-
-## Metodika razvoja softvera
-
-<p align="justify"> U opisu aplikacije, navedene su osnovne funkcionalnosti iste, te kako su nam zahtjevi aplikacije poznati, odlučili smo se koristiti vodopadni model razvoja softvera. Rezultat svake faze vodopadnog modela upravo je jedan ili više dokument. U prvoj fazi, koja je faza specifikacije, izrađujemo dokument pod nazivom „Projektna dokumentacija“. U fazi dizajna, izrađuje se dokument pod nazivom „Tehnička dokumentacija“. Kako radimo po sprintevima, dokumenti će se kroz cijeli razvoj projekta nadograđivati. Ono što je važno naglasiti upravo je to da se kod vodopadnog modela u svakoj fazi koriste informacije koje su prethodile istoj. </p>
-
-<figure>
-  <img src="https://github.com/doksara/microsensor/blob/master/Images/Metodika%20razvoja.png">
-</figure>
-<p align="center"><i>Slika 2. Slika 1. Prikaz vodopadnog modela prema I.Sommerville</i><p>
 
 ## Alati za izradu projekta
 
