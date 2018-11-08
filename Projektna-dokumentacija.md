@@ -27,6 +27,21 @@ Korisnik bi imao mogućnosti:
 </figure>
 <p align="center"><i>Slika 1. Prikaz studenta i zaduženja za prvi sprint</i><p>
 
+<p align="justify"> Uloge u Scrum metodologiji su <i> The Product Owner, Scrum Master i The Project Team.</i> Jedan od članova tima predstavljat će ulogu Scrum Mastera, te će svi članovi tima biti Project Team. Postoji velik opus programa za korištenje Scrum metodologije, mi smo odabrali rad u programu pod nazivom "Trello".  </p>
+Scrum Master:
+
+* Darjan Baričević
+* Definira zadatke i zadaje ih članovima
+* Upravlja radom tima
+
+The Project Team:
+
+* Ivan Jurčić
+* Martin Arežina
+* Danko Bukovac
+* Filip Belinić
+* Darjan Baričević
+
 
 ## Metodika razvoja softvera
 
