@@ -1,5 +1,5 @@
 # Sadržaj
-* [1. Uvod](https://github.com/foivz/r18010/wiki/Tehnička-dokumentacija#1-uvod)
+* [1. Uvod](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#1-uvod)
 * [2. Funkcionalnosti aplikacije](https://github.com/foivz/r18010/wiki/Tehnička-dokumentacija#2-funkcionalnosti-aplikacije)
 
 # 1. Uvod
