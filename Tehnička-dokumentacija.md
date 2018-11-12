@@ -39,6 +39,6 @@
 <p align="justify">Prvi model kojeg ćemo opisati te čini osnovu aplikacije je ERA model. Za izradu ERA modela i cjelokupne baze podataka koristili smo MySQL Workbench.</p>
 
 <figure>
-  <img src="">
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/era.png">
 </figure>
 <p align="center"><i>Slika 2. Prikaz ERA modela</i><p>
