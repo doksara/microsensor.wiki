@@ -52,29 +52,42 @@
 
 ## 4.2. Mockup aplikacije
 
+<div align="center">
+
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Prijava.PNG">
 </figure>
 <p align="center"><i>Slika 3. Prikaz prijave u aplikaciju</i><p>
+
+<p align="justify"> ***OPIS SLIKE*** </p>
 
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Izbornik.PNG">
 </figure>
 <p align="center"><i>Slika 4. Prikaz izbornika aplikacije</i><p>
 
+<p align="justify"> ***OPIS SLIKE*** </p>
+
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Prijava_prisustva.PNG">
 </figure>
 <p align="center"><i>Slika 5. Prikaz prijave prisutstva</i><p>
-<div align="center">
+
+<p align="justify"> ***OPIS SLIKE*** </p>
+
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Realni_podaci.PNG">
 </figure>
 <p align="center"><i>Slika 6. Prikaz realnih podataka senzora</i><p>
 <figure>
-</div>
+
+<p align="justify"> ***OPIS SLIKE*** </p>
 
 
   <img align="center" src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Statisti%C4%8Dki_podaci.PNG">
 </figure>
 <p align="center"><i>Slika 7. Prikaz statističkih podataka senzora</i><p>
+
+<p align="justify"> ***OPIS SLIKE*** </p>
+
+</div>
