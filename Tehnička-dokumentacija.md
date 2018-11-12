@@ -69,7 +69,7 @@
 <p align="justify"> Pritiskom na gumb u gornjem lijevom kutu aplikacije otvara se glavni izbornik. Pomoću glavnog izbornika korisnik može birati između nekoliko ponuđenih opcija. Pritiskom na opciju „Prijava prisustva“  korisnik se prebacuje na novi ekran na kojem može prijaviti svoje prisustvo na nastavi, dok pritiskom na opciju „Statistički podaci“ korisnik dobije uvid u statističke podatke o svim mjerenim vremenskim podacima. Također je dostupna opcija odjave iz aplikacije.</p>
 
 <figure>
-  <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Prijava_prisustva.PNG">
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/newPrijava_prisustva.PNG">
 </figure>
 <p align="center"><i>Slika 5. Prikaz prijave prisutstva</i><p>
 
