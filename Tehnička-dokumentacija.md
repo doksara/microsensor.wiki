@@ -1,6 +1,7 @@
 # Sadržaj
 * [1. Uvod](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#1-uvod)
 * [2. Funkcionalnosti aplikacije](https://github.com/foivz/r18010/wiki/Tehnička-dokumentacija#2-funkcionalnosti-aplikacije)
+* [3. Dizajn arhitekture softvera](https://github.com/foivz/r18010/wiki/Tehnička-dokumentacija#3-dizajn-arhitekture-softvera)
 
 # 1. Uvod
 <p align="justify">U ovome dokumentu opisat ćemo specifikaciju softverskih zahtjeva. Softver bi omogućio pregled podataka kao što su temperatura, vlaga zraka i količina svjetlosti u dvorani. Korisnici softvera imali bi uvid u podatke u realnom vremenu, ali i statističke podatke. Uz pomoć sustava, korisnik može prijaviti svoju prisutnost na predavanju u određenoj dvorani u kojoj se nalazi.</p>
@@ -17,3 +18,6 @@
      * Nakon prijave u aplikaciju, korisnik ima pregled u statističke podatke očitane sa raznih senzora kroz određeno razdoblje.
 * Sustav za prijavu prisutnosti na predavanju
      * Nakon prijave u aplikaciju, sustav dohvaća podatke sa senzora, točnije, u kojoj dvorani se nalazi, te korisnik može prijaviti svoju prisutnost na predavanju u dvorani u kojoj se nalazi.
+
+# 3. Dizajn arhitekture softvera
+
