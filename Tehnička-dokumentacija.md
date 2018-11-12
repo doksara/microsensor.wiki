@@ -59,21 +59,21 @@
 </figure>
 <p align="center"><i>Slika 3. Prikaz prijave u aplikaciju</i><p>
 
-<p align="justify"> ***OPIS SLIKE*** </p>
+<p align="justify"> Korisnici aplikacije (studenti) prijavljuju se pomoću svog AAI@EduHr elektroničkog identiteta. Nakon unosa korisničke oznake i lozinke, te pritiska na gumb prijave, aplikacija korisnika prebacuje na glavni zaslon aplikacije. </p>
 
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Izbornik.PNG">
 </figure>
 <p align="center"><i>Slika 4. Prikaz izbornika aplikacije</i><p>
 
-<p align="justify"> ***OPIS SLIKE*** </p>
+<p align="justify"> Pritiskom na gumb u gornjem lijevom kutu aplikacije otvara se glavni izbornik. Pomoću glavnog izbornika korisnik može birati između nekoliko ponuđenih opcija. Pritiskom na opciju „Prijava prisustva“  korisnik se prebacuje na novi ekran na kojem može prijaviti svoje prisustvo na nastavi, dok pritiskom na opciju „Statistički podaci“ korisnik dobije uvid u statističke podatke o svim mjerenim vremenskim podacima. Također je dostupna opcija odjave iz aplikacije.</p>
 
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Prijava_prisustva.PNG">
 </figure>
 <p align="center"><i>Slika 5. Prikaz prijave prisutstva</i><p>
 
-<p align="justify"> ***OPIS SLIKE*** </p>
+<p align="justify"> Kada korisnik odabere opciju „Prijava prisustva“ aplikacija automatski dohvaća podatke o kolegiju na kojem student želi zabilježiti svoje prisustvo, odnosno podatke o dvorani u kojoj se trenutno održava isti kolegij. Pritiskom na gumb „Prijavi se“ korisnik izvršava prijavu prisustva. </p>
 
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Realni_podaci.PNG">
@@ -81,13 +81,13 @@
 <p align="center"><i>Slika 6. Prikaz realnih podataka senzora</i><p>
 <figure>
 
-<p align="justify"> ***OPIS SLIKE*** </p>
+<p align="justify"> Na glavnom zaslonu aplikacije korisnik ima uvid u nekoliko podataka koji su dohvaćeni s micro:bit senzora. Podaci su mjereni u realnom vremenu unutar neke od prostorija fakulteta (na primjeru Dvorana 10), a na aplikaciji su prikazani sljedeći podaci: temperatura zraka, vlaga zraka, jačina svjetlosti. </p>
 
 
   <img align="center" src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Statisti%C4%8Dki_podaci.PNG">
 </figure>
 <p align="center"><i>Slika 7. Prikaz statističkih podataka senzora</i><p>
 
-<p align="justify"> ***OPIS SLIKE*** </p>
+<p align="justify"> Odabirom opcije „Statistički podaci“ na glavnom izborniku aplikacije korisnik dobiva uvid u podatke mjerene u nekom prošlom vremenu. Na primjeru zaslona aplikacije vidljivi su podaci mjereni u protekla četiri dana, odnosno dnevne varijacije između temperature i vlage zraka, te jačine svjetlosti. Putem jednostavnog grafa vizualno su prikazane razlike između izmjerenih temperatura zraka za neko prošlo vrijeme, u ovom slučaju za period od četiri dana.</p>
 
 </div>
