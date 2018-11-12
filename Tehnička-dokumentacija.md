@@ -42,3 +42,5 @@
   <img src="https://github.com/doksara/microsensor/blob/master/Images/era.png">
 </figure>
 <p align="center"><i>Slika 2. Prikaz ERA modela</i><p>
+
+<p align="justify">ERA model aplikacije sastoji se od osam entiteta: _kolegij_, _zgrada_, _korisnik_, _dvorana_, _mjerenje_, _raspored_, _prisutstvo_, _studenti_na_kolegiju_. Sve veze na modelu su 1:N.</p>
