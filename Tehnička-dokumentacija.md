@@ -51,3 +51,28 @@
 <p align="justify">U tablicu _zgrada_ spremamo naziv zgrade, upravo zbog toga što fakultet može imati više zgrada u kojoj se održavaju predavanja. Tablica _dvorana_ služi nam za spremanje dvorana, te sadrži vanjski ključ na tablicu _zgrada_. U tablicu _raspored_ spremamo podatke o održavanju predavanja određenog kolegija (koji je ujedno i vanjski ključ na tablicu _kolegij_) u određenoj dvorani (koja je ujedno i vanjski ključ na tablicu _dvorana_) te sadrži podatke o vremenu predavanja. U tablicu _mjerenje_ zapisujemo podatke koje dobivamo iz senzorskih očitanja. Zapisivat ćemo temperaturu, vlagu zraka, jakost svjetlosti, datum te dvoranu na koju se odnose navedena senzorska očitanja. </p>
 
 ## 4.2. Mockup aplikacije
+
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Prijava.PNG">
+</figure>
+<p align="center"><i>Slika 3. Prikaz prijave u aplikaciju</i><p>
+
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Izbornik.PNG">
+</figure>
+<p align="center"><i>Slika 4. Prikaz izbornika aplikacije</i><p>
+
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Prijava_prisustva.PNG">
+</figure>
+<p align="center"><i>Slika 5. Prikaz prijave prisutstva</i><p>
+
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Realni_podaci.PNG">
+</figure>
+<p align="center"><i>Slika 6. Prikaz realnih podataka senzora</i><p>
+<figure>
+
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Statisti%C4%8Dki_podaci.PNG">
+</figure>
+<p align="center"><i>Slika 7. Prikaz statističkih podataka senzora</i><p>
