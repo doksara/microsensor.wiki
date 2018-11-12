@@ -60,7 +60,7 @@ Projekt radimo po "Scrum" procesu, projektni plan biti će gotov u potpunosti ka
 
 ## Resursi
 
-<p align="justify"> Kako bi projekt kvalitetno i u potpunosti izradili, potrebni su nam određeni resursi. Resursi mogu biti ljudski i materijalni. Od ljudskih postoje pet resursa, od materijalnih 7 resursa. Na sljedećoj slici je popis svih resursa koji će biti korišteni za izradu projekta.  </p>
+<p align="justify"> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.  </p>
 
 <figure>
   <img src="">
