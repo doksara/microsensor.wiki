@@ -21,10 +21,6 @@ Korisnik bi imao mogućnosti:
 ## Projektni tim i metodologija
 
 <p align="justify"> Projektni tim sastoji se od pet studenata:Martin Arežina (MA), Filip Belinić (F), Darjan Baričević (DB), Danko Bukovac (D) i Ivan Jurčić (IJ). Svaki student ima određena zaduženja, a ona se razlikuju po svakom sprintu. Na navedenoj slici biti će prikazana zaduženja za prvi sprint projekta. Za prvi sprint dogovorena funkcionalna cjelina biti će prijava studenta. </p>
-<figure>
-  <img src="https://github.com/doksara/microsensor/blob/master/Images/Trello_sprint1.png">
-</figure>
-<p align="center"><i>Slika 1. Prikaz studenta i zaduženja za prvi sprint</i><p>
 
 <p align="justify"> Metodologija koju smo izabrali za razvoj našeg projekta bazira se na <i> Scrum </i> agilnoj razvojnoj metodi. Uloge u Scrum metodologiji su <i> The Product Owner, Scrum Master i The Project Team.</i> Jedan od članova tima predstavljat će ulogu Scrum Mastera, te će svi članovi tima biti Project Team. Postoji velik opus programa za korištenje Scrum metodologije, mi smo odabrali rad u programu pod nazivom "Trello".  </p>
 Scrum Master:
