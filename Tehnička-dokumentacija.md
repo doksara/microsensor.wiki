@@ -44,3 +44,8 @@
 <p align="center"><i>Slika 2. Prikaz ERA modela</i><p>
 
 <p align="justify">ERA model aplikacije sastoji se od osam entiteta: _kolegij_, _zgrada_, _korisnik_, _dvorana_, _mjerenje_, _raspored_, _prisutstvo_, _studenti_na_kolegiju_. Sve veze na modelu su 1:N.</p>
+
+<p align="justify">Tablica _korisnik_ sadrži atribute koji su vezani za korisnika. U tablicu spremamo ime, prezime, email i lozinku korisnika. Korisnika kreira referada kod upisa na fakultet. Nadalje, u tablicu _kolegij_ spremat ćemo nazive svih kolegija na fakultetu. U tablicu _prisustvo_ bilježit ćemo prisutnost korisnika (studenata) na predavanju, zapravo ćemo zapisati koji korisnik je bio na određenom kolegiju određenog datuma. Tablica _studenti_na_kolegiju_ sadrži popis studenata koji su bili prisutni na određenom kolegiju. Zapravo se radi o vanjskim ključevima na tablicu kolegij i tablicu korisnik. /p>
+
+<p align="justify">U tablicu _zgrada_ spremamo naziv zgrade, upravo zbog toga što fakultet može imati više zgrada u kojoj se održavaju predavanja. Tablica _dvorana_ služi nam za spremanje dvorana, te sadrži vanjski ključ na tablicu _zgrada_. U tablicu _raspored_ spremamo podatke o održavanju predavanja određenog kolegija (koji je ujedno i vanjski ključ na tablicu _kolegij_) u određenoj dvorani (koja je ujedno i vanjski ključ na tablicu _dvorana_) te sadrži podatke o vremenu predavanja. U tablicu _mjerenje_ zapisujemo podatke koje dobivamo iz senzorskih očitanja. Zapisivat ćemo temperaturu, vlagu zraka, jakost svjetlosti, datum te dvoranu na koju se odnose navedena senzorska očitanja. </p>
+
