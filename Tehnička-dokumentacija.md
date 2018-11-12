@@ -3,6 +3,8 @@
 * [2. Funkcionalnosti aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#2-funkcionalnosti-aplikacije)
 * [3. Dizajn arhitekture softvera](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#3-dizajn-arhitekture-softvera)
 * [4. Modeliranje aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#4-modeliranje-aplikacije)
+     * [4.1. ERA model](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#41-era-model)
+
 
 
 # 1. Uvod
@@ -32,3 +34,5 @@
 
 # 4. Modeliranje aplikacije
 <p align="justify">Kod modeliranja aplikacije koristit ćemo razne dijagrame i modele kako bi prikazali rad aplikacije i njenje funkcionalnosti, te ćemo ih detaljno analizirati i opisati.</p>
+
+## 4.1. ERA model
