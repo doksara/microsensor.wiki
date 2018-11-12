@@ -66,12 +66,14 @@
   <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Prijava_prisustva.PNG">
 </figure>
 <p align="center"><i>Slika 5. Prikaz prijave prisutstva</i><p>
-
-<figure align="center">
+<div align="center">
+<figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Realni_podaci.PNG">
 </figure>
 <p align="center"><i>Slika 6. Prikaz realnih podataka senzora</i><p>
 <figure>
+</div>
+
 
   <img align="center" src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Statisti%C4%8Dki_podaci.PNG">
 </figure>
