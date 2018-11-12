@@ -73,6 +73,6 @@
 <p align="center"><i>Slika 6. Prikaz realnih podataka senzora</i><p>
 <figure>
 
-  <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Statisti%C4%8Dki_podaci.PNG">
+  <img align="center" src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Statisti%C4%8Dki_podaci.PNG">
 </figure>
 <p align="center"><i>Slika 7. Prikaz statističkih podataka senzora</i><p>
