@@ -62,7 +62,7 @@ Projekt radimo po "Scrum" procesu, projektni plan biti će gotov u potpunosti ka
 <figure>
   <https://github.com/doksara/microsensor/blob/master/Images/sprint3.png">
 </figure>
-<p align="center"><i>Slika 2. Prikaz studenata i zaduženja za treći sprint</i><p>
+<p align="center"><i>Slika 3. Prikaz studenata i zaduženja za treći sprint</i><p>
 
 ## Resursi
 
