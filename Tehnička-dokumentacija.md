@@ -28,6 +28,8 @@
 
 <p align="justify">Slika prikazuje dizajn arhitekture sustava u kojem aplikacija Microsensor radi, te prikazuje poveznice između arhitekturalnih jedinica. Aplikaciju je moguće koristiti na Android uređajima na kojima je instalirana ***VERZIJA***. Preduvijet za korištenje aplikacije je povezanost na internet, zbog toga što se baza podataka nalazi na serveru a dohvaća se sa web servisa. </p>
 
+![Arhitektura aplikacije - viša razina](https://i.imgur.com/m0HIuWv.png)
+
 <figure>
   <img src="">
 </figure>
