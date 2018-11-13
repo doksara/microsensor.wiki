@@ -37,6 +37,15 @@
 <p align="center"><i>Slika 1. Prikaz dizajna arhitekture sustava</i><p>
 
 ## 3.1. WEB servis
+<p align="justify">Svi podaci koje aplikacija dohvaća sa microbita pohranjuju se u bazu podataka koja se nalazi na udaljenom serveru. S obzirom da je arhitektura sustava takva da se ne koristi lokalna baza podataka na mobilnom uređaju, kako bi se ostvarilo slanje podataka s mobilnog uređaja u bazu podataka implementirat će se web servisi koji će omogućiti slanje i čitanje podataka iz baze. WEB servis je skripta koja je pohranjena na poslužitelju se odgovarajućom URL adresom 
+na koju se šalju HTTP zahtjevi kako bi se ostvarila komunikacija. Nakon što skripta primi HTTP zahtjev izvrše se određeni upiti nad bazom podataka te se ti podaci vraćaju natrag mobilnoj aplikaciji u JSON obliku. Sve skripte web servisa biti će napisane u PHP programskom jeziku. Za svaku pojedinu aktivnost bit će napravljena poseban skripta, mada je moguće staviti i sve u jednu, ali zbog preglednosti će biti razdvojene. Trenutno nakon prvog sprinta kreirana je klasa koja omogućuje povezivanje na bazu podataka, te izvršavanje select, insert, update i delete upita. Kako je u prvom sprintu napravljena samo funkcionalnost prijave implementirana je skripta provjeraPrijave.php koja prima email i lozinku korisnika koji se prijavljuje, a zatim provjerava postoji li takav korisnik u bazi. Interno u timu je dogovoreno da je struktura JSON odgovora sljedeća:
+{
+    "success": 0 ili 1,
+    "message": "Wrong parameters!" "Data arrived!" "No data!",
+    "data": [
+    ]
+}
+U navedenom JSON formatu success je 0 ako je neuspješno izvršen HTTP poziv (pogrešni parametri ili nema podataka), a 1 je ukoliko JSON sadrži neke podatke. Message opisuje odgovor, dok data sadrži podatke koji su rezultat upita u bazi. Npr. kod provjere prijave ako je se korisnik uspješno prijavio JSON u data polju sadrži ime, prezime, email i id korisnika, dok je u ostalim slučajevima polje data prazno.</p>
 
 # 4. Modeliranje aplikacije
 <p align="justify">Kod modeliranja aplikacije koristit ćemo razne dijagrame i modele kako bi prikazali rad aplikacije i njenje funkcionalnosti, te ćemo ih detaljno analizirati i opisati.</p>
