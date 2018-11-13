@@ -4,8 +4,6 @@
 * [Metodika razvoja softvera](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#metodika-razvoja-softvera)
 * [Alati za izradu projekta](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#alati-za-izradu-projekta)
 * [Izrada projektnog plana](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#izrada-projektnog-plana)
-* [Resursi](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#resursi)
-* [Troškovi](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#tro%C5%A1kovi)
 
 
 ## O projektu
@@ -64,17 +62,5 @@ Projekt radimo po "Scrum" procesu, projektni plan biti će gotov u potpunosti ka
 </figure>
 <p align="center"><i>Slika 3. Prikaz studenata i zaduženja za treći sprint</i><p>
 
-## Resursi
-
-<p align="justify"> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.  </p>
-
-<figure>
-  <img src="">
-</figure>
-<p align="center"><i>Slika 4. Prikaz resursa</i><p>
-
-## Troškovi
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
 
