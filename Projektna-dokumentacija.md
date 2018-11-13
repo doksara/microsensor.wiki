@@ -57,10 +57,12 @@ Projekt radimo po "Scrum" procesu, projektni plan biti će gotov u potpunosti ka
 </figure>
 <p align="center"><i>Slika 2. Prikaz studenata i zaduženja za drugi sprint</i><p>
 
+<p align="justify"> U drugom sprintu podjelili smo sljedeće zadatke: izradu funkcionalnosti odjave iz aplikacije realizirati će Darjan Baričević, isto tako, izraditi će grafičko sučelje svih aktivnosti, te će u suradnji sa Ivanom Jurčićem uspostaviti osnovnu komunikaciju između microbita i mobilnog uređaja. Ivan će postaviti microbit te instalirati senzor za vlagu. Filip Belinić zadužen je za dopunjenje projektne i tehničke dokumentacije. Danko Bukovac će u suradnji sa Martinom Arežinom razviti programsku logiku za prikaz trenutnih i statističkih podataka sa senzora. </p>
+
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/sprint3.png">
 </figure>
 <p align="center"><i>Slika 3. Prikaz studenata i zaduženja za treći sprint</i><p>
 
-
+<p align="justify"> U trećem sprintu podjelili smo sljedeće zadatke: Darjan Baričević će u suradnji sa Ivanom Jurčićem izraditi digitalno-edukacijske materijale, Filip Belinić će dovršiti projektnu i tehničku dokumentaciju te će izraditi korisničku dokumentaciju. Martin Arežina izraditi će skriptu za prijavu prisustva studenata i skriptu za dohvaćanje evidencije prisustva. Danko Bukovac razvit će programsku logiku za prikaz evidencije prisustva te programsku logiku za prijavu prisustva. </p>
 
