@@ -6,6 +6,7 @@
 * [4. Modeliranje aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#4-modeliranje-aplikacije)
      * [4.1. ERA model](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#41-era-model)
      * [4.2. Mockup aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#42-mockup-aplikacije)
+* [5. Testiranje prijave](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#5-testiranje-prijave)
 
 
 
@@ -108,3 +109,11 @@ U navedenom JSON formatu success je 0 ako je neuspješno izvršen HTTP poziv (po
 <p align="justify"> Odabirom opcije „Statistički podaci“ na glavnom izborniku aplikacije korisnik dobiva uvid u podatke mjerene u nekom prošlom vremenu. Na primjeru zaslona aplikacije vidljivi su podaci mjereni u protekla četiri dana, odnosno dnevne varijacije između temperature i vlage zraka, te jačine svjetlosti. Putem jednostavnog grafa vizualno su prikazane razlike između izmjerenih temperatura zraka za neko prošlo vrijeme, u ovom slučaju za period od četiri dana.</p>
 
 </div>
+
+# 5. Testiranje prijave
+
+<p align="justify">Korisnik koji postoji u bazi podataka:<br>
+Email: admin@foi.hr<br>
+Password: admin<br>
+
+Zbog različitih postavki operacijskog sustava nekada se zabranjuje pozivanje web servisa putem HTTP veze pa se pojavi error: java.net.UnknownServiceException: CLEARTEXT communication to airmicrosensor.000webhostapp.com not permitted by network security policy. Zbog toga je unutar AndroidManifest.xml potrebno unutar oznake application dodati android:usesCleartextTraffic="true".</p>
