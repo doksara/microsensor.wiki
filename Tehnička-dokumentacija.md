@@ -36,6 +36,8 @@
 </figure>
 <p align="center"><i>Slika 1. Prikaz dizajna arhitekture sustava</i><p>
 
+## 3.1. WEB servis
+
 # 4. Modeliranje aplikacije
 <p align="justify">Kod modeliranja aplikacije koristit ćemo razne dijagrame i modele kako bi prikazali rad aplikacije i njenje funkcionalnosti, te ćemo ih detaljno analizirati i opisati.</p>
 
