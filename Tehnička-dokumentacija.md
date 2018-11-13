@@ -6,6 +6,7 @@
 * [4. Modeliranje aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#4-modeliranje-aplikacije)
      * [4.1. ERA model](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#41-era-model)
      * [4.2. Mockup aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#42-mockup-aplikacije)
+     * [4.3. Arhitektura aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#43-arhitektura-aplikacije)
 * [5. Testiranje prijave](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#5-testiranje-prijave)
 
 
@@ -104,6 +105,20 @@ U navedenom JSON formatu success je 0 ako je neuspješno izvršen HTTP poziv (po
 <p align="center"><i>Slika 8. Prikaz statističkih podataka senzora</i><p>
 
 <p align="justify"> Odabirom opcije „Statistički podaci“ na glavnom izborniku aplikacije korisnik dobiva uvid u podatke mjerene u nekom prošlom vremenu. Na primjeru zaslona aplikacije vidljivi su podaci mjereni u protekla četiri dana, odnosno dnevne varijacije između temperature i vlage zraka, te jačine svjetlosti. Putem jednostavnog grafa vizualno su prikazane razlike između izmjerenih temperatura zraka za neko prošlo vrijeme, u ovom slučaju za period od četiri dana.</p>
+
+</div>
+
+
+## 4.3. Arhitektura aplikacije
+
+<div align="center">
+
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/microsensor_arhitektura_niza_razina.png">
+</figure>
+<p align="center"><i>Slika 9. Arhitektura niže razine</i><p>
+
+<p align="justify"> Korisnici aplikacije dobivaju informacije i upravljaju aplikacijom preko korisničkog sučelja. To sučelje predaju podatke dobivene od korisnika modulu za obradu podataka koji ih nakon obrade šalje prezentacijskom modulu koji vrši prikaz na mobilnom uređaju. Modul za komunikaciju putem Bluetooth veze povezuje se sa Microbitom preko sučelja Bluetooth Low Energy. Microbit šalje podatke sa senzora na svoje Bluetooth sučelje koje ga prosljeđuje Android mobilnom uređaju. Modul za obradu podataka koristi modul za slanje web zahtjeva kako bi poslao i primio podatke iz baze podataka. Modul za slanje web zahtjeva sučelje je prema web servisu koji se odvija na web poslužitelju i komunicira sa bazom podataka. Web servis ovisno o zahtjevima koje zaprima od modula za slanje web zahtjeva obavlja čitanje ili pisanje u bazu podataka.</p>
 
 </div>
 
