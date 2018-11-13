@@ -60,7 +60,7 @@ Projekt radimo po "Scrum" procesu, projektni plan biti će gotov u potpunosti ka
 <p align="center"><i>Slika 2. Prikaz studenata i zaduženja za drugi sprint</i><p>
 
 <figure>
-  <https://github.com/doksara/microsensor/blob/master/Images/sprint3.png">
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/sprint3.png">
 </figure>
 <p align="center"><i>Slika 3. Prikaz studenata i zaduženja za treći sprint</i><p>
 
