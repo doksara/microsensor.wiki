@@ -26,7 +26,7 @@
 
 # 3. Dizajn arhitekture softvera
 
-<p align="justify">Slika prikazuje dizajn arhitekture sustava u kojem aplikacija Microsensor radi, te prikazuje poveznice između arhitekturalnih jedinica. Aplikaciju je moguće koristiti na Android uređajima na kojima je instalirana ***VERZIJA***. Preduvijet za korištenje aplikacije je povezanost na internet, zbog toga što se baza podataka nalazi na serveru a dohvaća se sa web servisa. </p>
+<p align="justify">Slika prikazuje dizajn arhitekture sustava u kojem aplikacija Microsensor radi, te prikazuje poveznice između arhitekturalnih jedinica. Aplikaciju je moguće koristiti na Android uređajima na kojima je instalirana ***VERZIJA***. Kako bi aplikacija nesmetano mogla raditi potrebno je biti povezan na internet iz razloga što se baza podataka nalazi na udaljenom web poslužitelju. Komunikacija između između mobilnog i microbit uređaja se ostvaruje putem bluetooth tehnologije, gdje je microbit uređaj postavljen u beacon modu, tj. odašilje podatke svim uređajima u blizini. Baza podataka je implementirana u MySQL sustavu za upravljanje bazom podataka, a hostana je na preko besplatnog hosting sustava [000webhost](https://www.000webhost.com). </p>
 
 ![Arhitektura aplikacije - viša razina](https://i.imgur.com/m0HIuWv.png)
 
