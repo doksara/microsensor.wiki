@@ -51,12 +51,18 @@ Projekt radimo po "Scrum" procesu, projektni plan biti će gotov u potpunosti ka
   <img src="https://github.com/doksara/microsensor/blob/master/Images/Trello_sprint1.png">
 </figure>
 <p align="center"><i>Slika 1. Prikaz studenata i zaduženja za prvi sprint</i><p>
-
-![Slika 2. Prikaz studenata i zaduženja za drugisprint](https://github.com/doksara/microsensor/blob/master/Images/sprint2.png)
-
-![Slika 3. Prikaz studenata i zaduženja za treći sprint](https://github.com/doksara/microsensor/blob/master/Images/sprint3.png)
  
 <p align="justify"> Svaki sprint traje po 2 tjedna, a u prvom sprintu podjelili smo sljedeće zadatke: zadatak izrade Mock-up-a aplikacije imao je Ivan Jurčić, Martin Arežina imao je zadatak implementirati skripte za rad s bazom podataka te kreirati bazu podataka, Filip Belinić za zadatak je imao izraditi projektnu dokumentaciju i dio tehničke dokumentacije, Darjan Baričević i Martin Arežina imaju zadatak izraditi funkcionalnost prijave korisnika u aplikaciju, a Danko Bukovac za zadatak ima implementaciju "Retrofita" za komuniciranje sa web servisima.  </p>
+
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/sprint2.png">
+</figure>
+<p align="center"><i>Slika 2. Prikaz studenata i zaduženja za drugi sprint</i><p>
+
+<figure>
+  <https://github.com/doksara/microsensor/blob/master/Images/sprint3.png">
+</figure>
+<p align="center"><i>Slika 2. Prikaz studenata i zaduženja za treći sprint</i><p>
 
 ## Resursi
 
