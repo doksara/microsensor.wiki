@@ -29,7 +29,7 @@
 
 # 3. Dizajn arhitekture softvera
 
-<p align="justify">Slika prikazuje dizajn arhitekture sustava u kojem aplikacija Microsensor radi, te prikazuje poveznice između arhitekturalnih jedinica. Aplikaciju je moguće koristiti na Android uređajima na kojima je instalirana ***VERZIJA***. Kako bi aplikacija nesmetano mogla raditi potrebno je biti povezan na internet iz razloga što se baza podataka nalazi na udaljenom web poslužitelju. Komunikacija između između mobilnog i microbit uređaja se ostvaruje putem bluetooth tehnologije, gdje je microbit uređaj postavljen u beacon modu, tj. odašilje podatke svim uređajima u blizini. Baza podataka je implementirana u MySQL sustavu za upravljanje bazom podataka, a hostana je na besplatnom hosting sustavu 000webhost.com </p>
+<p align="justify">Slika prikazuje višu razinu arhitekture sustava u kojem aplikacija Microsensor radi, te prikazuje poveznice između arhitekturalnih jedinica. Aplikaciju je moguće koristiti na Android uređajima na kojima je instalirana ***VERZIJA***. Kako bi aplikacija nesmetano mogla raditi potrebno je biti povezan na internet iz razloga što se baza podataka nalazi na udaljenom web poslužitelju. Komunikacija između između mobilnog i microbit uređaja se ostvaruje putem bluetooth tehnologije, gdje je microbit uređaj postavljen u "beacon" modu, tj. odašilje podatke svim uređajima u blizini. Baza podataka je implementirana u MySQL sustavu za upravljanje bazom podataka, a hostana je na besplatnom hosting sustavu 000webhost.com </p>
 
 ![Arhitektura aplikacije - viša razina](https://i.imgur.com/m0HIuWv.png)
 
@@ -37,6 +37,17 @@
   <img src="">
 </figure>
 <p align="center"><i>Slika 1. Prikaz dizajna arhitekture sustava</i><p>
+
+<div align="center">
+
+<p align="justify"> Korisnici aplikacije dobivaju informacije i upravljaju aplikacijom preko korisničkog sučelja. To sučelje predaju podatke dobivene od korisnika modulu za obradu podataka koji ih nakon obrade šalje prezentacijskom modulu koji vrši prikaz na mobilnom uređaju. Modul za komunikaciju putem Bluetooth veze povezuje se sa Microbitom preko sučelja Bluetooth Low Energy. Microbit šalje podatke sa senzora na svoje Bluetooth sučelje koje ga prosljeđuje Android mobilnom uređaju. Modul za obradu podataka koristi modul za slanje web zahtjeva kako bi poslao i primio podatke iz baze podataka. Modul za slanje web zahtjeva sučelje je prema web servisu koji se odvija na web poslužitelju i komunicira sa bazom podataka. Web servis ovisno o zahtjevima koje zaprima od modula za slanje web zahtjeva obavlja čitanje ili pisanje u bazu podataka.</p>
+
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/microsensor_arhitektura_niza_razina.png">
+</figure>
+<p align="center"><i>Slika 9. Arhitektura niže razine</i><p>
+
+</div>
 
 ## 3.1. WEB servis
 <p align="justify">Svi podaci koje aplikacija dohvaća sa microbita pohranjuju se u bazu podataka koja se nalazi na udaljenom serveru. S obzirom da je arhitektura sustava takva da se ne koristi lokalna baza podataka na mobilnom uređaju, kako bi se ostvarilo slanje podataka s mobilnog uređaja u bazu podataka implementirat će se web servisi koji će omogućiti slanje i čitanje podataka iz baze. WEB servis je skripta koja je pohranjena na poslužitelju se odgovarajućom URL adresom 
@@ -105,20 +116,6 @@ U navedenom JSON formatu success je 0 ako je neuspješno izvršen HTTP poziv (po
 <p align="center"><i>Slika 8. Prikaz statističkih podataka senzora</i><p>
 
 <p align="justify"> Odabirom opcije „Statistički podaci“ na glavnom izborniku aplikacije korisnik dobiva uvid u podatke mjerene u nekom prošlom vremenu. Na primjeru zaslona aplikacije vidljivi su podaci mjereni u protekla četiri dana, odnosno dnevne varijacije između temperature i vlage zraka, te jačine svjetlosti. Putem jednostavnog grafa vizualno su prikazane razlike između izmjerenih temperatura zraka za neko prošlo vrijeme, u ovom slučaju za period od četiri dana.</p>
-
-</div>
-
-
-## 4.3. Arhitektura aplikacije
-
-<div align="center">
-
-<figure>
-  <img src="https://github.com/doksara/microsensor/blob/master/Images/microsensor_arhitektura_niza_razina.png">
-</figure>
-<p align="center"><i>Slika 9. Arhitektura niže razine</i><p>
-
-<p align="justify"> Korisnici aplikacije dobivaju informacije i upravljaju aplikacijom preko korisničkog sučelja. To sučelje predaju podatke dobivene od korisnika modulu za obradu podataka koji ih nakon obrade šalje prezentacijskom modulu koji vrši prikaz na mobilnom uređaju. Modul za komunikaciju putem Bluetooth veze povezuje se sa Microbitom preko sučelja Bluetooth Low Energy. Microbit šalje podatke sa senzora na svoje Bluetooth sučelje koje ga prosljeđuje Android mobilnom uređaju. Modul za obradu podataka koristi modul za slanje web zahtjeva kako bi poslao i primio podatke iz baze podataka. Modul za slanje web zahtjeva sučelje je prema web servisu koji se odvija na web poslužitelju i komunicira sa bazom podataka. Web servis ovisno o zahtjevima koje zaprima od modula za slanje web zahtjeva obavlja čitanje ili pisanje u bazu podataka.</p>
 
 </div>
 
