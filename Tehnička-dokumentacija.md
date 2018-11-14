@@ -42,7 +42,7 @@
 <figure>
   <img src="https://i.imgur.com/m0HIuWv.png">
 </figure>
-<p align="center"><i>Slika 1. Prikaz više razine arhitekture sustava</i></p>
+<p align="center"><i>Slika 1. Prikaz više razine arhitekture sustava</i></p><br>
 
 <div align="center">
 
