@@ -1,7 +1,6 @@
 # Micro:sensor
-<p align="center">
+
 <img src="https://i.imgur.com/VfzmNRy.png" width="350">
-</p>
 
 ## Sadržaj
 * [Podaci o timu](https://github.com/doksara/microsensor/wiki#podaci-o-timu)
