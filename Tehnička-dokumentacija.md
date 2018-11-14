@@ -1,8 +1,8 @@
 # Sadržaj
 * [1. Uvod](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#1-uvod)
 * [2. Funkcionalnosti aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#2-funkcionalnosti-aplikacije)
-* [3. Korisnički zahtjevi](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#3-funkcionalnosti-aplikacije)
-* [4. Ograničenja](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#4-funkcionalnosti-aplikacije)
+* [3. Korisnički zahtjevi](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#3-korisni%C4%8Dki-zahtjevi)
+* [4. Ograničenja](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#4-ograni%C4%8Denja)
 * [5. Dizajn arhitekture softvera](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#5-dizajn-arhitekture-softvera)
      * [5.1. Web servis](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#51-web-servis)
 * [6. Modeliranje aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#6-modeliranje-aplikacije)
