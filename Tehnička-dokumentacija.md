@@ -29,7 +29,7 @@
 
 # 3. Korisnički zahtjevi
 
-<p align="justify">Za korištenje aplikacije Micro:sensor potreban je mobilni uređaj sa Bluetooth tehnologijom, te pristup internetu.</p><br>
+<p align="justify">Za korištenje aplikacije Micro:sensor potreban je mobilni uređaj sa Bluetooth tehnologijom, te pristup internetu.</p>
 
 # 4. Ograničenja
 
