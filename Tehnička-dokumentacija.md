@@ -31,12 +31,10 @@
 
 <p align="justify">Slika prikazuje višu razinu arhitekture sustava u kojem aplikacija Microsensor radi, te prikazuje poveznice između arhitekturalnih jedinica. Aplikaciju je moguće koristiti na Android uređajima na kojima je instalirana ***VERZIJA***. Kako bi aplikacija nesmetano mogla raditi potrebno je biti povezan na internet iz razloga što se baza podataka nalazi na udaljenom web poslužitelju. Komunikacija između između mobilnog i microbit uređaja se ostvaruje putem bluetooth tehnologije, gdje je microbit uređaj postavljen u "beacon" modu, tj. odašilje podatke svim uređajima u blizini. Baza podataka je implementirana u MySQL sustavu za upravljanje bazom podataka, a hostana je na besplatnom hosting sustavu 000webhost.com </p>
 
-![Arhitektura aplikacije - viša razina](https://i.imgur.com/m0HIuWv.png)
-
 <figure>
-  <img src="">
+  <img src="https://i.imgur.com/m0HIuWv.png">
 </figure>
-<p align="center"><i>Slika 1. Prikaz dizajna arhitekture sustava</i><p>
+<p align="center"><i>Slika 1. Prikaz više razine arhitekture sustava</i><p>
 
 <div align="center">
 
@@ -45,7 +43,7 @@
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/microsensor_arhitektura_niza_razina.png">
 </figure>
-<p align="center"><i>Slika 9. Arhitektura niže razine</i><p>
+<p align="center"><i>Slika 2. Arhitektura niže razine</i><p>
 
 </div>
 
