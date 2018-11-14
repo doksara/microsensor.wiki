@@ -37,12 +37,12 @@
 
 # 5. Dizajn arhitekture softvera
 
-<p align="justify">Slika prikazuje višu razinu arhitekture sustava u kojem aplikacija Microsensor radi, te prikazuje poveznice između arhitekturalnih jedinica. Aplikaciju je moguće koristiti na Android uređajima na kojima je instalirana ***VERZIJA***. Kako bi aplikacija nesmetano mogla raditi potrebno je biti povezan na internet iz razloga što se baza podataka nalazi na udaljenom web poslužitelju. Komunikacija između između mobilnog i microbit uređaja se ostvaruje putem bluetooth tehnologije, gdje je microbit uređaj postavljen u "beacon" modu, tj. odašilje podatke svim uređajima u blizini. Baza podataka je implementirana u MySQL sustavu za upravljanje bazom podataka, a hostana je na besplatnom hosting sustavu 000webhost.com </p><br>
+<p align="justify">Slika prikazuje višu razinu arhitekture sustava u kojem aplikacija Microsensor radi, te prikazuje poveznice između arhitekturalnih jedinica. Kako bi aplikacija nesmetano mogla raditi potrebno je biti povezan na internet iz razloga što se baza podataka nalazi na udaljenom web poslužitelju. Komunikacija između između mobilnog i microbit uređaja se ostvaruje putem bluetooth tehnologije, gdje je microbit uređaj postavljen u "beacon" modu, tj. odašilje podatke svim uređajima u blizini. Baza podataka je implementirana u MySQL sustavu za upravljanje bazom podataka, a hostana je na besplatnom hosting sustavu 000webhost.com </p><br>
 
 <figure>
   <img src="https://i.imgur.com/m0HIuWv.png">
 </figure>
-<p align="center"><i>Slika 1. Prikaz više razine arhitekture sustava</i><p>
+<p align="center"><i>Slika 1. Prikaz više razine arhitekture sustava</i></p>
 
 <div align="center">
 
@@ -51,7 +51,7 @@
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/microsensor_arhitektura_niza_razina.png">
 </figure>
-<p align="center"><i>Slika 2. Prikaz niže razine arhitekture sustava</i><p>
+<p align="center"><i>Slika 2. Prikaz niže razine arhitekture sustava</i></p>
 
 </div>
 
@@ -62,11 +62,14 @@ na koju se šalju HTTP zahtjevi kako bi se ostvarila komunikacija. HTTP zahtjevi
 <figure>
   <img src="https://i.imgur.com/31cPyPx.png">
 </figure>
-<p align="center"><i>Slika 3. Struktura JSON odgovora web servisa</i><p>
+<p align="center"><i>Slika 3. Struktura JSON odgovora web servisa</i></p>
 
 <p align="justify">U navedenom JSON formatu success je 0 ako je neuspješno izvršen HTTP poziv (pogrešni parametri ili nema podataka), a 1 je ukoliko JSON sadrži neke podatke. Message opisuje odgovor, dok data sadrži podatke koji su rezultat upita u bazi. Npr. kod provjere prijave ako je se korisnik uspješno prijavio JSON u data polju sadrži ime, prezime, email i id korisnika, dok je u ostalim slučajevima polje data prazno.</p>
 
-![Slika 2. Prikaz odgovora web servisa kod uspješne prijave](https://github.com/doksara/microsensor/blob/master/Images/provjeraPrijaveWEBServis.png)
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/provjeraPrijaveWEBServis.png">
+</figure>
+<p align="center"><i>Slika 4. Prikaz odgovora web servisa kod uspješne prijave</i></p>
 
 
 # 6. Modeliranje aplikacije
