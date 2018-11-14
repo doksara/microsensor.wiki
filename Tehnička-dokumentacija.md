@@ -29,7 +29,11 @@
 
 # 3. Korisnički zahtjevi
 
+<p align="justify">Za korištenje aplikacije Micro:sensor potreban je mobilni uređaj sa Bluetooth tehnologijom, te pristup internetu.</p><br>
+
 # 4. Ograničenja
+
+<p align="justify">Aplikacija je vezana samo uz Android tehnologiju i za njeno korištenje potrebno je imati minimalnu verziju sustava Android 7.0 Nougat (SDK 24). Isto tako, aplikacija je namijenjena korištenju na fakultetima, pa je za prijavu u aplikaciju potrebno imati AAI@EduHR korisnički račun.</p><br>
 
 # 5. Dizajn arhitekture softvera
 
