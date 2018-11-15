@@ -47,7 +47,7 @@
 <div align="center">
 
 <p align="justify"> Kako bi još bolje shvatili funkcionalnost sustava, u nastavku je prikazana niža razina arhitekture sustava. Korisnici aplikacije dobivaju informacije i upravljaju aplikacijom preko korisničkog sučelja. To sučelje predaju podatke dobivene od korisnika modulu za obradu podataka koji ih nakon obrade šalje prezentacijskom modulu koji vrši prikaz na mobilnom uređaju. U prezentacijskom modulu je korištena <a href="http://jakewharton.github.io/butterknife/">Butter Knife</a> biblioteka koja omogućuje spajanje (engl. <i>binding</i>) polja i metoda sa prikazom (engl. <i>view</i>) pomoću anotacija. Modul za komunikaciju putem Bluetooth veze povezuje se sa Microbitom preko sučelja Bluetooth Low Energy. Microbit šalje podatke sa senzora na svoje Bluetooth sučelje koje ga prosljeđuje Android mobilnom uređaju. Modul za obradu podataka koristi modul za slanje web zahtjeva kako bi poslao i primio podatke iz baze podataka. Modul za slanje web zahtjeva sučelje je prema web servisu koji se odvija na web poslužitelju i komunicira sa bazom podataka. Valja napomenuti da ovaj modul koristi 3 vanjske biblioteke: </p>
-<ol type="1" align="left">
+<ol type="1" style="text-align: float: left">
    <li><a href="https://square.github.io/retrofit/">Retrofit</a> - služi za "pretvaranje" vanjskog web servisa u Java sučelje</li>
    <li><a href="https://github.com/google/gson">GSON</a> - služi za pretvorbu JSON objekta u Java objekte i obrnuto</li>
    <li><a href="http://square.github.io/okhttp/">OkHttp</a> - HTTP klijent koji omogućava slanje i primanje više zahtjeva unutar jednog socketa</li>
