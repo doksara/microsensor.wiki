@@ -2,7 +2,7 @@
 * [1. Uvod](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#1-uvod)
 * [2. Funkcionalnosti aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#2-funkcionalnosti-aplikacije)
 * [3. Korisnički zahtjevi](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#3-korisni%C4%8Dki-zahtjevi)
-* [4. Nefunkcionalni zahtjevi](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#7-testiranje-prijave)
+* [4. Nefunkcionalni zahtjevi](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#4-nefunkcionalni-zahtjevi)
 * [5. Ograničenja](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#4-ograni%C4%8Denja)
 * [6. Dizajn arhitekture softvera](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#5-dizajn-arhitekture-softvera)
      * [6.1. Web servis](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#51-web-servis)
