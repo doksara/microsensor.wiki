@@ -34,7 +34,7 @@
 
 # 4. Nefunkcionalni zahtjevi
 
-<p align="justify"> Nefunkcionalni zahtjevi zapravo su opisnici sustava. Oni moraju biti potpuni i konzistentni kako nebi došlo do raznih poteškoća u radu aplikacije. Razlikujemo tri tipa nefunkcionalnih zahtjeva, a to su zahtjevi programskog produkta, organizacijski zahtjevi i vanjski zahtjevi. <ul>Zahtjevi programskog produkta su: <li>sadasd</li> </p>
+<p align="justify"> Nefunkcionalni zahtjevi zapravo su opisnici sustava. Oni moraju biti potpuni i konzistentni kako nebi došlo do raznih poteškoća u radu aplikacije. Razlikujemo tri tipa nefunkcionalnih zahtjeva, a to su zahtjevi programskog produkta, organizacijski zahtjevi i vanjski zahtjevi. <ul>Zahtjevi programskog produkta su: <li>Sustav mora raditi na Android operativnom sustavu</li></ul> </p>
 
 # 5. Ograničenja
 
