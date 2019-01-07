@@ -4,6 +4,7 @@
 * [Metodika razvoja softvera](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#metodika-razvoja-softvera)
 * [Alati za izradu projekta](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#alati-za-izradu-projekta)
 * [Izrada projektnog plana](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#izrada-projektnog-plana)
+* [Troškovi](https://github.com/doksara/microsensor/wiki/Projektna-dokumentacija#troskovi)
 
 
 ## O projektu
@@ -66,3 +67,4 @@ Projekt radimo po "Scrum" procesu, projektni plan biti će gotov u potpunosti ka
 
 <p align="justify"> U trećem sprintu podjelili smo sljedeće zadatke: Darjan Baričević će u suradnji sa Ivanom Jurčićem izraditi digitalno-edukacijske materijale, Filip Belinić će dovršiti projektnu i tehničku dokumentaciju te će izraditi korisničku dokumentaciju. Martin Arežina izraditi će skriptu za prijavu prisustva studenata i skriptu za dohvaćanje evidencije prisustva. Danko Bukovac razvit će programsku logiku za prikaz evidencije prisustva te programsku logiku za prijavu prisustva. </p>
 
+## Troškovi
