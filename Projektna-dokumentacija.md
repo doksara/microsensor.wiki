@@ -68,3 +68,5 @@ Projekt radimo po "Scrum" procesu, projektni plan biti će gotov u potpunosti ka
 <p align="justify"> U trećem sprintu podjelili smo sljedeće zadatke: Darjan Baričević će u suradnji sa Ivanom Jurčićem izraditi digitalno-edukacijske materijale, Filip Belinić će dovršiti projektnu i tehničku dokumentaciju te će izraditi korisničku dokumentaciju. Martin Arežina izraditi će skriptu za prijavu prisustva studenata i skriptu za dohvaćanje evidencije prisustva. Danko Bukovac razvit će programsku logiku za prikaz evidencije prisustva te programsku logiku za prijavu prisustva. </p>
 
 ## Troškovi
+
+<p align="justify"> Kako bi odredili ukupne troškove izrade projekta, potrebno je odrediti satnicu pojedinog člana tima. Satnica pojedinog člana dogovorena je na 9$ po satu.  </p>
