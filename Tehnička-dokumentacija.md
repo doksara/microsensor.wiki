@@ -2,13 +2,15 @@
 * [1. Uvod](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#1-uvod)
 * [2. Funkcionalnosti aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#2-funkcionalnosti-aplikacije)
 * [3. Korisnički zahtjevi](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#3-korisni%C4%8Dki-zahtjevi)
-* [4. Ograničenja](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#4-ograni%C4%8Denja)
-* [5. Dizajn arhitekture softvera](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#5-dizajn-arhitekture-softvera)
-     * [5.1. Web servis](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#51-web-servis)
-* [6. Modeliranje aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#6-modeliranje-aplikacije)
+* [4. Nefunkcionalni zahtjevi](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#7-testiranje-prijave)
+
+* [5. Ograničenja](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#4-ograni%C4%8Denja)
+* [6. Dizajn arhitekture softvera](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#5-dizajn-arhitekture-softvera)
+     * [6.1. Web servis](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#51-web-servis)
+* [7. Modeliranje aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#6-modeliranje-aplikacije)
      * [6.1. ERA model](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#61-era-model)
      * [6.2. Mockup aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#62-mockup-aplikacije)
-* [7. Testiranje prijave](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#7-testiranje-prijave)
+* [8. Testiranje prijave](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#7-testiranje-prijave)
 
 
 # 1. Uvod
@@ -31,11 +33,13 @@
 
 <p align="justify">Za korištenje aplikacije Micro:sensor potreban je mobilni uređaj sa Bluetooth tehnologijom, te pristup internetu.</p>
 
-# 4. Ograničenja
+# 4. Nefunkcionalni zahtjevi
+
+# 5. Ograničenja
 
 <p align="justify">Aplikacija je vezana samo uz Android tehnologiju i za njeno korištenje potrebno je imati minimalnu verziju sustava Android 7.0 Nougat (SDK 24). Isto tako, aplikacija je namijenjena korištenju na fakultetima, pa je za prijavu u aplikaciju potrebno imati AAI@EduHR korisnički račun.</p>
 
-# 5. Dizajn arhitekture softvera
+# 6. Dizajn arhitekture softvera
 
 <p align="justify">Slika prikazuje višu razinu arhitekture sustava u kojem aplikacija Microsensor radi, te prikazuje poveznice između arhitekturalnih jedinica. Kako bi aplikacija nesmetano mogla raditi potrebno je biti povezan na internet iz razloga što se baza podataka nalazi na udaljenom web poslužitelju. Komunikacija između između mobilnog i microbit uređaja se ostvaruje putem bluetooth tehnologije, gdje je microbit uređaj postavljen u "beacon" modu, tj. odašilje podatke svim uređajima u blizini. Baza podataka je implementirana u MySQL sustavu za upravljanje bazom podataka, a hostana je na besplatnom hosting sustavu 000webhost.com </p><br>
 
@@ -62,7 +66,7 @@
 
 </div>
 
-## 5.1. WEB servis
+## 6.1. WEB servis
 <p align="justify">Svi podaci koje aplikacija dohvaća sa microbita pohranjuju se u bazu podataka koja se nalazi na udaljenom serveru. S obzirom da je arhitektura sustava takva da se ne koristi lokalna baza podataka na mobilnom uređaju, kako bi se ostvarilo slanje podataka s mobilnog uređaja u bazu podataka implementirat će se web servisi koji će omogućiti slanje i čitanje podataka iz baze. WEB servis je skripta koja je pohranjena na poslužitelju se odgovarajućom URL adresom 
 na koju se šalju HTTP zahtjevi kako bi se ostvarila komunikacija. HTTP zahtjevi se iz android aplikacije šalju koristeći Retrofit. Nakon što skripta primi HTTP zahtjev izvrše se određeni upiti nad bazom podataka te se isti podaci vraćaju natrag mobilnoj aplikaciji u JSON obliku. Sve skripte web servisa biti će napisane u PHP programskom jeziku. Za svaku pojedinu aktivnost bit će napravljena poseban skripta, premda je moguće staviti i sve u jednu, ali zbog preglednosti će biti razdvojene. Trenutno nakon prvog sprinta kreirana je klasa koja omogućuje povezivanje na bazu podataka, te izvršavanje select, insert, update i delete upita. Kako je u prvom sprintu napravljena samo funkcionalnost prijave implementirana je skripta provjeraPrijave.php koja prima email i lozinku korisnika koji se prijavljuje, a zatim provjerava postoji li takav korisnik u bazi. Interno je u timu dogovoreno da je struktura JSON odgovora sljedeća:</p>
 
@@ -79,7 +83,7 @@ na koju se šalju HTTP zahtjevi kako bi se ostvarila komunikacija. HTTP zahtjevi
 <p align="center"><i>Slika 4. Prikaz odgovora web servisa kod uspješne prijave</i></p>
 
 
-# 6. Modeliranje aplikacije
+# 7. Modeliranje aplikacije
 <p align="justify">Kod modeliranja aplikacije koristit ćemo razne dijagrame i modele kako bi prikazali rad aplikacije i njenje funkcionalnosti, te ćemo ih detaljno analizirati i opisati.</p>
 
 ## 6.1. ERA model
@@ -138,7 +142,7 @@ na koju se šalju HTTP zahtjevi kako bi se ostvarila komunikacija. HTTP zahtjevi
 
 </div>
 
-# 7. Testiranje prijave
+# 8. Testiranje prijave
 
 <p align="justify">Korisnik koji postoji u bazi podataka:<br>
 Email: admin@foi.hr<br>
