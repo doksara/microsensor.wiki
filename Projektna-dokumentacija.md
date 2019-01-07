@@ -83,7 +83,7 @@ Projekt radimo po "Scrum" procesu, projektni plan biti će gotov u potpunosti ka
 </figure>
 <p align="center"><i>Slika 5. Prikaz troškova po sprintevima</i><p>
 
-<p align="justify"> </p>
+<p align="justify"> Nakon što su definirane satnice pojedinog člana, te popisana zaduženja, moguće je izračunati ukupni trošak. O ukupnom trošku najbolje govori sljedeća slika, u kojoj su poredani troškovi po sprintovima, a ukupni trošak iznosi 1,746.00$. </p>
 
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/Troskovi.png">
