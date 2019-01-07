@@ -76,16 +76,16 @@ Projekt radimo po "Scrum" procesu, projektni plan biti će gotov u potpunosti ka
 </figure>
 <p align="center"><i>Slika 4. Prikaz svih zaduženja studenata</i><p>
 
-<p align="justify"> Veoma je zanimljivo vidjeti troškove po sprintevima. Naime, trošak prvog sprinta iznosi 414.00$, drugog sprinta iznosi 621.00$, a trećeg sprinta iznosi 711.00$ što govori sljedeća slika.  </p>
+<p align="justify"> Veoma je zanimljivo vidjeti troškove po sprintevima. Naime, trošak prvog sprinta iznosi 414.00$, drugog sprinta iznosi 621.00$, a trećeg sprinta iznosi 711.00$ što je vidljivo iz sljedeće slike. Zadnji sprint trajao nam je najdulje te su u njemu završene određene funkcionalnosti što je rezultiralo troškovno najskupljim sprintom.  </p>
 
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/Troskovi%20po%20sprintovima.png">
 </figure>
 <p align="center"><i>Slika 5. Prikaz troškova po sprintevima</i><p>
 
-<p align="justify"> Kako bi odredili ukupne troškove izrade projekta, potrebno je odrediti satnicu pojedinog člana tima. Satnica pojedinog člana dogovorena je na 9$/h. Kada je dogovorena satnica, potrebno je popisati sva zaduženja članova, što prikazuje sljedeća slika.  </p>
+<p align="justify"> </p>
 
 <figure>
-  <img src="https://github.com/doksara/microsensor/blob/master/Images/Sprintevi.png">
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/Troskovi.png">
 </figure>
-<p align="center"><i>Slika 4. Prikaz svih zaduženja studenata</i><p>
+<p align="center"><i>Slika 6. Prikaz troškova</i><p>
