@@ -70,3 +70,8 @@ Projekt radimo po "Scrum" procesu, projektni plan biti će gotov u potpunosti ka
 ## Troškovi
 
 <p align="justify"> Kako bi odredili ukupne troškove izrade projekta, potrebno je odrediti satnicu pojedinog člana tima. Satnica pojedinog člana dogovorena je na 9$ po satu.  </p>
+
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/Sprintevi.png">
+</figure>
+<p align="center"><i>Slika 4. Prikaz zaduženja studenata</i><p>
