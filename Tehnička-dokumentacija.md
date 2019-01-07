@@ -34,6 +34,8 @@
 
 # 4. Nefunkcionalni zahtjevi
 
+<p align="justify"> Nefunkcionalni zahtjevi zapravo su opisnici sustava. Oni moraju biti potpuni i konzistentni kako nebi došlo do raznih poteškoća u radu aplikacije. Razlikujemo tri tipa nefunkcionalnih zahtjeva, a to su zahtjevi programskog produkta, organizacijski zahtjevi i vanjski zahtjevi. <ul>Zahtjevi programskog produkta su: <li>sadasd</li> </p>
+
 # 5. Ograničenja
 
 <p align="justify">Aplikacija je vezana samo uz Android tehnologiju i za njeno korištenje potrebno je imati minimalnu verziju sustava Android 7.0 Nougat (SDK 24). Isto tako, aplikacija je namijenjena korištenju na fakultetima, pa je za prijavu u aplikaciju potrebno imati AAI@EduHR korisnički račun.</p>
