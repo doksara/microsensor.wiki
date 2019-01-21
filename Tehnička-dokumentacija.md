@@ -1,3 +1,8 @@
+# Ostali artefakti
+- Trello | [Management Board](https://trello.com/b/Qm5LqJyq/management-board)
+- GitHub repozitorij | [microsensor](https://github.com/doksara/microsensor) 
+- Github | [Sonarqube reports](https://github.com/doksara/microsensor/wiki/Sonarqube-reports)
+
 # Sadržaj
 * [1. Uvod](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#1-uvod)
 * [2. Funkcionalnosti aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#2-funkcionalnosti-aplikacije)
