@@ -89,11 +89,12 @@ na koju se šalju HTTP zahtjevi kako bi se ostvarila komunikacija. HTTP zahtjevi
 </figure>
 <p align="center"><i>Slika 4. Prikaz odgovora web servisa kod uspješne prijave</i></p>
 
+# 7. Modularnost
 
-# 7. Modeliranje aplikacije
+# 8. Modeliranje aplikacije
 <p align="justify">Kod modeliranja aplikacije koristit ćemo razne dijagrame i modele kako bi prikazali rad aplikacije i njenje funkcionalnosti, te ćemo ih detaljno analizirati i opisati.</p>
 
-## 6.1. ERA model
+## 8.1. ERA model
 <p align="justify">Prvi model kojeg ćemo opisati te čini osnovu aplikacije je ERA model. Za izradu ERA modela i cjelokupne baze podataka koristili smo MySQL Workbench.</p>
 
 <figure>
@@ -107,7 +108,7 @@ na koju se šalju HTTP zahtjevi kako bi se ostvarila komunikacija. HTTP zahtjevi
 
 <p align="justify">U tablicu _zgrada_ spremamo naziv zgrade, upravo zbog toga što fakultet može imati više zgrada u kojoj se održavaju predavanja. Tablica _dvorana_ služi nam za spremanje dvorana, te sadrži vanjski ključ na tablicu _zgrada_. U tablicu _raspored_ spremamo podatke o održavanju predavanja određenog kolegija (koji je ujedno i vanjski ključ na tablicu _kolegij_) u određenoj dvorani (koja je ujedno i vanjski ključ na tablicu _dvorana_) te sadrži podatke o vremenu predavanja. U tablicu _mjerenje_ zapisujemo podatke koje dobivamo iz senzorskih očitanja. Zapisivat ćemo temperaturu, vlagu zraka, jakost svjetlosti, datum te dvoranu na koju se odnose navedena senzorska očitanja. </p>
 
-## 6.2. Mockup aplikacije
+## 8.2. Mockup aplikacije
 
 <div align="center">
 
@@ -149,7 +150,7 @@ na koju se šalju HTTP zahtjevi kako bi se ostvarila komunikacija. HTTP zahtjevi
 
 </div>
 
-# 8. Testiranje prijave
+# 9. Testiranje prijave
 
 <p align="justify">Korisnik koji postoji u bazi podataka:<br>
 Email: admin@foi.hr<br>
