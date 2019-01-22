@@ -11,10 +11,11 @@
 * [5. Ograničenja](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#4-ograni%C4%8Denja)
 * [6. Dizajn arhitekture softvera](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#5-dizajn-arhitekture-softvera)
      * [6.1. Web servis](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#51-web-servis)
-* [7. Modeliranje aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#6-modeliranje-aplikacije)
-     * [6.1. ERA model](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#61-era-model)
-     * [6.2. Mockup aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#62-mockup-aplikacije)
-* [8. Testiranje prijave](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#7-testiranje-prijave)
+* [7. Modularnost](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#7-modularnost)
+* [8. Modeliranje aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#8-modeliranje-aplikacije)
+     * [8.1. ERA model](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#81-era-model)
+     * [8.2. Mockup aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#82-mockup-aplikacije)
+* [9. Testiranje prijave](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#9-testiranje-prijave)
 
 
 # 1. Uvod
