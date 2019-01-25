@@ -92,7 +92,7 @@ na koju se šalju HTTP zahtjevi kako bi se ostvarila komunikacija. HTTP zahtjevi
 # 7. Modularnost
 S ciljem implementacije programskog proizvoda sa čistom arhitekturom, prilikom razvoja funkcionalnosti 'Prikaz statističkih podataka' korišten je princip modularnosti. Sukladno tome, svaki način prikaza statističkih podataka biti će izdvojen kao zaseban modul (komponenta). 
 
-![Modularnost](https://i.imgur.com/NINZRer.png)
+![Modularnost](https://i.imgur.com/topmorF.png)
 
 U ovom slučaju, prikaz statističkih podataka u obliku liste (**ListModuleFragment**) čini jedan modul, a prikaz statističkih podataka u obliku grafa (**GraphModuleFragment**) čini drugi modul. Na ovaj način sustav postaje slabo povezan (engl. _loose coupled_) jer komponente sustava nemaju puno znanja o drugim komponentama, te tako ne ovise previše jedna o drugoj. Svaki modul (komponenta) se tako može isključiti ili uključiti po potrebi. Nadalje, sustav je dostupan za proširenje pa se tako dodavanje novog prikaza statističkih podataka (npr. u obliku izvještaja) može izvesti jednostavnim kreiranjem novog modula te implementacijom sučelja (**Display Module**) koji **StatisticsViewFragment** zahtjeva.
 
