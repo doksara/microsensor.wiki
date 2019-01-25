@@ -51,7 +51,7 @@
 <p align="justify">Slika prikazuje višu razinu arhitekture sustava u kojem aplikacija Microsensor radi, te prikazuje poveznice između arhitekturalnih jedinica. Kako bi aplikacija nesmetano mogla raditi potrebno je biti povezan na internet iz razloga što se baza podataka nalazi na udaljenom web poslužitelju. Komunikacija između između mobilnog i microbit uređaja se ostvaruje putem bluetooth tehnologije, gdje je microbit uređaj postavljen u "beacon" modu, tj. odašilje podatke svim uređajima u blizini. Baza podataka je implementirana u MySQL sustavu za upravljanje bazom podataka, a hostana je na besplatnom hosting sustavu 000webhost.com </p><br>
 
 <figure>
-  <img src="https://i.imgur.com/m0HIuWv.png">
+  <img src="https://i.imgur.com/YSZRbma.png">
 </figure>
 <p align="center"><i>Slika 1. Prikaz više razine arhitekture sustava</i></p><br>
 
