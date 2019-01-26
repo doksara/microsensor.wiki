@@ -25,9 +25,32 @@
 <p align="justify">U ovome dokumentu opisat ćemo specifikaciju softverskih zahtjeva. Softver bi omogućio pregled podataka kao što su temperatura, vlaga zraka i količina svjetlosti u dvorani. Korisnici softvera imali bi uvid u podatke u realnom vremenu, ali i statističke podatke. Uz pomoć sustava, korisnik može prijaviti svoju prisutnost na predavanju u određenoj dvorani u kojoj se nalazi.</p>
 
 * Sustav za prijavu 
-     * Prilikom otvaranja aplikacije, korisnik je tražen za unos osobnih podataka koje je dobio od strane fakulteta kako bi se prijavio u aplikaciju.
+     * Prilikom otvaranja aplikacije, korisnik je tražen za unos osobnih podataka koje je dobio od strane fakulteta kako bi se prijavio u aplikaciju. 
+
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/Korisnik.png">
+</figure>
+<p align="center"><i>Slika 1. Prikaz fragmenta ERA modela za funkcionalnost prijave</i></p>
+
+
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/Korisnik.png">
+</figure>
+<p align="center"><i>Slika 1. Prikaz fragmenta ERA modela za funkcionalnost prijave</i></p>
+
+<p align="justify">Tablica _korisnik_ sadrži atribute koji su vezani za korisnika. U tablicu spremamo ime, prezime, email i lozinku korisnika. Korisnika kreira referada kod upisa na fakultet.<p/>
+
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Prijava.PNG">
+</figure>
+<p align="center"><i>Slika 2. Prikaz Mockup-a za funkcionalnost prijave</i></p>
+
+<p align="justify"> Korisnici aplikacije (studenti) prijavljuju se pomoću svog AAI@EduHr elektroničkog identiteta. Nakon unosa korisničke oznake i lozinke, te pritiska na gumb prijave, aplikacija korisnika prebacuje na glavni zaslon aplikacije. </p>
+
 * Sustav za mjerenje i prikaz podataka u realnom vremenu
      * Nakon prijave u aplikaciju, korisnik ima pregled u podatke očitane sa raznih senzora u realnom vremenu. 
+
+
 * Sustav za statistički prikaz podataka
      * Nakon prijave u aplikaciju, korisnik ima pregled u statističke podatke očitane sa raznih senzora kroz određeno razdoblje.
 * Sustav za prijavu prisutnosti na predavanju
@@ -118,7 +141,7 @@ U ovom slučaju, prikaz statističkih podataka u obliku liste (**ListModuleFragm
 </figure>
 <p align="center"><i>Slika 6. Prikaz prijave u aplikaciju</i><p>
 
-<p align="justify"> Korisnici aplikacije (studenti) prijavljuju se pomoću svog AAI@EduHr elektroničkog identiteta. Nakon unosa korisničke oznake i lozinke, te pritiska na gumb prijave, aplikacija korisnika prebacuje na glavni zaslon aplikacije. </p>
+
 
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Izbornik.PNG">
