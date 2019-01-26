@@ -60,6 +60,8 @@
 <p align="center"><i>Slika 4. Prikaz fragmenta ERA modela za funkcionalnost prikaza realnih podataka</i></p>
 </div>
 
+<p align="justify">U tablicu _mjerenje_ zapisujemo podatke koje dobivamo iz senzorskih očitanja. Zapisivat ćemo temperaturu, vlagu zraka, jakost svjetlosti, datum te dvoranu na koju se odnose navedena senzorska očitanja.</p>
+
 <div align="center">
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Realni_podaci.PNG">
@@ -73,7 +75,7 @@
 </figure>
 <p align="center"><i>Slika 6. Prikaz Use Case dijagrama za funkcionalnost prijave</i></p>
 </div>
-<p align="justify"> Korisnici aplikacije (studenti) prijavljuju se pomoću svog AAI@EduHr elektroničkog identiteta. Nakon unosa korisničke oznake i lozinke, te pritiska na gumb prijave, aplikacija korisnika prebacuje na glavni zaslon aplikacije. </p>
+<p align="justify"> Na glavnom zaslonu aplikacije korisnik ima uvid u nekoliko podataka koji su dohvaćeni s micro:bit senzora. Podaci su mjereni u realnom vremenu unutar neke od prostorija fakulteta (na primjeru Dvorana 10), a na aplikaciji su prikazani sljedeći podaci: temperatura zraka, vlaga zraka, jačina svjetlosti. </p>
 
 * Sustav za statistički prikaz podataka
      * Nakon prijave u aplikaciju, korisnik ima pregled u statističke podatke očitane sa raznih senzora kroz određeno razdoblje.
