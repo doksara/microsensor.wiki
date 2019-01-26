@@ -60,7 +60,7 @@
 <p align="center"><i>Slika 4. Prikaz fragmenta ERA modela za funkcionalnost prikaza realnih podataka</i></p>
 </div>
 
-<p align="justify">U tablicu _zgrada_ spremamo naziv zgrade, upravo zbog toga što fakultet može imati više zgrada u kojoj se održavaju predavanja. Tablica _dvorana_ služi nam za spremanje dvorana, te sadrži vanjski ključ na tablicu _zgrada_.U tablicu _mjerenje_ zapisujemo podatke koje dobivamo iz senzorskih očitanja. Zapisivat ćemo temperaturu, vlagu zraka, jakost svjetlosti, datum te dvoranu na koju se odnose navedena senzorska očitanja.</p>
+<p align="justify">U tablicu _zgrada_ spremamo naziv zgrade, upravo zbog toga što fakultet može imati više zgrada u kojoj se održavaju predavanja. Tablica _dvorana_ služi nam za spremanje dvorana, te sadrži vanjski ključ na tablicu _zgrada_. U tablicu _mjerenje_ zapisujemo podatke koje dobivamo iz senzorskih očitanja. Zapisivat ćemo temperaturu, vlagu zraka, jakost svjetlosti, datum te dvoranu na koju se odnose navedena senzorska očitanja.</p>
 
 <div align="center">
 <figure>
@@ -73,12 +73,21 @@
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/UseCasePodaci.jpg">
 </figure>
-<p align="center"><i>Slika 6. Prikaz Use Case dijagrama za funkcionalnost prijave</i></p>
+<p align="center"><i>Slika 6. Prikaz Use Case dijagrama za funkcionalnost prikaza realnih podataka</i></p>
 </div>
 <p align="justify"> Na glavnom zaslonu aplikacije korisnik ima uvid u nekoliko podataka koji su dohvaćeni s micro:bit senzora. Podaci su mjereni u realnom vremenu unutar neke od prostorija fakulteta (na primjeru Dvorana 10), a na aplikaciji su prikazani sljedeći podaci: temperatura zraka, vlaga zraka, jačina svjetlosti. </p>
 
 * Sustav za statistički prikaz podataka
      * Nakon prijave u aplikaciju, korisnik ima pregled u statističke podatke očitane sa raznih senzora kroz određeno razdoblje.
+
+<div align="center">
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/UseCasePodaci.jpg">
+</figure>
+<p align="center"><i>Slika 7. Prikaz Mockup-a za funkcionalnost prikaza statističkih podataka</i></p>
+</div>
+<p align="justify"> Na glavnom zaslonu aplikacije korisnik ima uvid u nekoliko podataka koji su dohvaćeni s micro:bit senzora. Podaci su mjereni u realnom vremenu unutar neke od prostorija fakulteta (na primjeru Dvorana 10), a na aplikaciji su prikazani sljedeći podaci: temperatura zraka, vlaga zraka, jačina svjetlosti. </p>
+
 * Sustav za prijavu prisutnosti na predavanju
      * Nakon prijave u aplikaciju, sustav dohvaća podatke sa senzora, točnije, u kojoj dvorani se nalazi, te korisnik može prijaviti svoju prisutnost na predavanju u dvorani u kojoj se nalazi.
 
