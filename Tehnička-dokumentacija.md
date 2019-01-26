@@ -6,15 +6,15 @@
 # Sadržaj
 * [1. Uvod](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#1-uvod)
 * [2. Funkcionalni zahtjevi](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#2-funkcionalni-zahtjevi)
-* [4. Nefunkcionalni zahtjevi](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#4-nefunkcionalni-zahtjevi)
-* [5. Ograničenja](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#4-ograni%C4%8Denja)
-* [6. Dizajn arhitekture softvera](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#5-dizajn-arhitekture-softvera)
-     * [6.1. Web servis](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#51-web-servis)
-* [7. Modularnost](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#7-modularnost)
-* [8. Modeliranje aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#8-modeliranje-aplikacije)
-     * [8.1. ERA model](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#81-era-model)
-     * [8.2. Mockup aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#82-mockup-aplikacije)
-* [9. Testiranje prijave](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#9-testiranje-prijave)
+* [3. Nefunkcionalni zahtjevi](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#4-nefunkcionalni-zahtjevi)
+* [4. Ograničenja](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#4-ograni%C4%8Denja)
+* [5. Dizajn arhitekture softvera](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#5-dizajn-arhitekture-softvera)
+     * [5.1. Web servis](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#51-web-servis)
+* [6. Modularnost](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#7-modularnost)
+* [7. Modeliranje aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#8-modeliranje-aplikacije)
+     * [7.1. ERA model](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#81-era-model)
+     * [7.2. Mockup aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#82-mockup-aplikacije)
+* [8. Testiranje prijave](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#9-testiranje-prijave)
 
 
 # 1. Uvod
@@ -69,7 +69,7 @@
 
 </div>
 
-## 6.1. WEB servis
+## 5.1. WEB servis
 <p align="justify">Svi podaci koje aplikacija dohvaća sa microbita pohranjuju se u bazu podataka koja se nalazi na udaljenom serveru. S obzirom da je arhitektura sustava takva da se ne koristi lokalna baza podataka na mobilnom uređaju, kako bi se ostvarilo slanje podataka s mobilnog uređaja u bazu podataka implementirat će se web servisi koji će omogućiti slanje i čitanje podataka iz baze. WEB servis je skripta koja je pohranjena na poslužitelju se odgovarajućom URL adresom 
 na koju se šalju HTTP zahtjevi kako bi se ostvarila komunikacija. HTTP zahtjevi se iz android aplikacije šalju koristeći Retrofit. Nakon što skripta primi HTTP zahtjev izvrše se određeni upiti nad bazom podataka te se isti podaci vraćaju natrag mobilnoj aplikaciji u JSON obliku. Sve skripte web servisa biti će napisane u PHP programskom jeziku. Za svaku pojedinu aktivnost bit će napravljena poseban skripta, premda je moguće staviti i sve u jednu, ali zbog preglednosti će biti razdvojene. Trenutno nakon prvog sprinta kreirana je klasa koja omogućuje povezivanje na bazu podataka, te izvršavanje select, insert, update i delete upita. Kako je u prvom sprintu napravljena samo funkcionalnost prijave implementirana je skripta provjeraPrijave.php koja prima email i lozinku korisnika koji se prijavljuje, a zatim provjerava postoji li takav korisnik u bazi. Interno je u timu dogovoreno da je struktura JSON odgovora sljedeća:</p>
 
@@ -85,17 +85,17 @@ na koju se šalju HTTP zahtjevi kako bi se ostvarila komunikacija. HTTP zahtjevi
 </figure>
 <p align="center"><i>Slika 4. Prikaz odgovora web servisa kod uspješne prijave</i></p>
 
-# 7. Modularnost
+# 6. Modularnost
 S ciljem implementacije programskog proizvoda sa čistom arhitekturom, prilikom razvoja funkcionalnosti 'Prikaz statističkih podataka' korišten je princip modularnosti. Sukladno tome, svaki način prikaza statističkih podataka biti će izdvojen kao zaseban modul (komponenta). 
 
 ![Modularnost](https://i.imgur.com/topmorF.png)
 
 U ovom slučaju, prikaz statističkih podataka u obliku liste (**ListModuleFragment**) čini jedan modul, a prikaz statističkih podataka u obliku grafa (**GraphModuleFragment**) čini drugi modul. Na ovaj način sustav postaje slabo povezan (engl. _loose coupled_) jer komponente sustava nemaju puno znanja o drugim komponentama, te tako ne ovise previše jedna o drugoj. Svaki modul (komponenta) se tako može isključiti ili uključiti po potrebi. Nadalje, sustav je dostupan za proširenje pa se tako dodavanje novog prikaza statističkih podataka (npr. u obliku izvještaja) može izvesti jednostavnim kreiranjem novog modula te implementacijom sučelja (**Display Module**) koji **StatisticsViewFragment** zahtjeva.
 
-# 8. Modeliranje aplikacije
+# 7. Modeliranje aplikacije
 <p align="justify">Kod modeliranja aplikacije koristit ćemo razne dijagrame i modele kako bi prikazali rad aplikacije i njenje funkcionalnosti, te ćemo ih detaljno analizirati i opisati.</p>
 
-## 8.1. ERA model
+## 7.1. ERA model
 <p align="justify">Prvi model kojeg ćemo opisati te čini osnovu aplikacije je ERA model. Za izradu ERA modela i cjelokupne baze podataka koristili smo MySQL Workbench.</p>
 
 <figure>
@@ -109,7 +109,7 @@ U ovom slučaju, prikaz statističkih podataka u obliku liste (**ListModuleFragm
 
 <p align="justify">U tablicu _zgrada_ spremamo naziv zgrade, upravo zbog toga što fakultet može imati više zgrada u kojoj se održavaju predavanja. Tablica _dvorana_ služi nam za spremanje dvorana, te sadrži vanjski ključ na tablicu _zgrada_. U tablicu _raspored_ spremamo podatke o održavanju predavanja određenog kolegija (koji je ujedno i vanjski ključ na tablicu _kolegij_) u određenoj dvorani (koja je ujedno i vanjski ključ na tablicu _dvorana_) te sadrži podatke o vremenu predavanja. U tablicu _mjerenje_ zapisujemo podatke koje dobivamo iz senzorskih očitanja. Zapisivat ćemo temperaturu, vlagu zraka, jakost svjetlosti, datum te dvoranu na koju se odnose navedena senzorska očitanja. </p>
 
-## 8.2. Mockup aplikacije
+## 7.2. Mockup aplikacije
 
 <div align="center">
 
@@ -151,7 +151,7 @@ U ovom slučaju, prikaz statističkih podataka u obliku liste (**ListModuleFragm
 
 </div>
 
-# 9. Testiranje prijave
+# 8. Testiranje prijave
 
 <p align="justify">Korisnik koji postoji u bazi podataka:<br>
 Email: admin@foi.hr<br>
