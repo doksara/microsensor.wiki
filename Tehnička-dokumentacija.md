@@ -102,7 +102,7 @@
 
 <div align="center">
 <figure>
-  <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Prijava_prisustva.PNG">
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/newPrijava_prisustva.PNG">
 </figure>
 <p align="center"><i>Slika 9. Prikaz Mockup-a za funkcionalnost prijave prisutstva</i></p>
 </div>
