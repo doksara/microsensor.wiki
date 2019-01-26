@@ -172,3 +172,10 @@ U ovom slučaju, prikaz statističkih podataka u obliku liste (**ListModuleFragm
 
 
 # 7. Microbit kod
+
+<p align="justify">Ovo poglavlje sadrži prikaz programskog koda za razvoj microbit aplikacije, koji je izrađen na stranici MakeCode.<p/>
+
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/microbitkod.png">
+</figure>
+<p align="center"><i>Slika . Prikaz microbit koda</i></p>
