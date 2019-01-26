@@ -90,7 +90,7 @@
 
 <div align="center">
 <figure>
-  <img src="https://github.com/doksara/microsensor/blob/master/Images/Prusutstvo%20na%20kolegiju.png">
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/era2.png">
 </figure>
 <p align="center"><i>Slika 8. Prikaz fragmenta ERA modela za funkcionalnost prijave prisutstva</i></p>
 </div>
