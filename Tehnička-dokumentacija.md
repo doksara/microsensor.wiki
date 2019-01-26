@@ -10,7 +10,7 @@
 * [4. Ograničenja](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#4-ograni%C4%8Denja)
 * [5. Dizajn arhitekture softvera](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#5-dizajn-arhitekture-softvera)
      * [5.1. Web servis](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#51-web-servis)
-     * [5.2. Dijagrami klasa](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#51-web-servis)
+     * [5.2. Dijagrami klasa](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#52-dijagrami-klasa)
 * [6. Modularnost](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#6-modularnost)
 * [7. Microbit kod](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#7-microbit-kod)
 
