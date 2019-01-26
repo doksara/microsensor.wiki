@@ -26,25 +26,20 @@
 
 * Sustav za prijavu 
      * Prilikom otvaranja aplikacije, korisnik je tražen za unos osobnih podataka koje je dobio od strane fakulteta kako bi se prijavio u aplikaciju. 
+<div align="center">
 
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/Korisnik.png">
 </figure>
 <p align="center"><i>Slika 1. Prikaz fragmenta ERA modela za funkcionalnost prijave</i></p>
-
-
-<figure>
-  <img src="https://github.com/doksara/microsensor/blob/master/Images/Korisnik.png">
-</figure>
-<p align="center"><i>Slika 1. Prikaz fragmenta ERA modela za funkcionalnost prijave</i></p>
-
+</div>
 <p align="justify">Tablica _korisnik_ sadrži atribute koji su vezani za korisnika. U tablicu spremamo ime, prezime, email i lozinku korisnika. Korisnika kreira referada kod upisa na fakultet.<p/>
-
+<div align="center">
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Prijava.PNG">
 </figure>
 <p align="center"><i>Slika 2. Prikaz Mockup-a za funkcionalnost prijave</i></p>
-
+</div>
 <p align="justify"> Korisnici aplikacije (studenti) prijavljuju se pomoću svog AAI@EduHr elektroničkog identiteta. Nakon unosa korisničke oznake i lozinke, te pritiska na gumb prijave, aplikacija korisnika prebacuje na glavni zaslon aplikacije. </p>
 
 * Sustav za mjerenje i prikaz podataka u realnom vremenu
