@@ -127,7 +127,7 @@
 <figure>
   <img src="https://i.imgur.com/YSZRbma.png">
 </figure>
-<p align="center"><i>Slika 1. Prikaz više razine arhitekture sustava</i></p><br>
+<p align="center"><i>Slika 11. Prikaz više razine arhitekture sustava</i></p><br>
 
 <div>
 
@@ -143,7 +143,7 @@
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/microsensor_arhitektura_niza_razina.png">
 </figure>
-<p align="center"><i>Slika 2. Prikaz niže razine arhitekture sustava</i></p>
+<p align="center"><i>Slika 12. Prikaz niže razine arhitekture sustava</i></p>
 
 </div>
 
@@ -154,14 +154,14 @@ na koju se šalju HTTP zahtjevi kako bi se ostvarila komunikacija. HTTP zahtjevi
 <figure>
   <img src="https://i.imgur.com/31cPyPx.png">
 </figure>
-<p align="center"><i>Slika 3. Struktura JSON odgovora web servisa</i></p>
+<p align="center"><i>Slika 13. Struktura JSON odgovora web servisa</i></p>
 
 <p align="justify">U navedenom JSON formatu success je 0 ako je neuspješno izvršen HTTP poziv (pogrešni parametri ili nema podataka), a 1 je ukoliko JSON sadrži neke podatke. Message opisuje odgovor, dok data sadrži podatke koji su rezultat upita u bazi. Npr. kod provjere prijave ako je se korisnik uspješno prijavio JSON u data polju sadrži ime, prezime, email i id korisnika, dok je u ostalim slučajevima polje data prazno.</p>
 
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/provjeraPrijaveWEBServis.png">
 </figure>
-<p align="center"><i>Slika 4. Prikaz odgovora web servisa kod uspješne prijave</i></p>
+<p align="center"><i>Slika 14. Prikaz odgovora web servisa kod uspješne prijave</i></p>
 
 # 6. Modularnost
 S ciljem implementacije programskog proizvoda sa čistom arhitekturom, prilikom razvoja funkcionalnosti 'Prikaz statističkih podataka' korišten je princip modularnosti. Sukladno tome, svaki način prikaza statističkih podataka biti će izdvojen kao zaseban modul (komponenta). 
@@ -178,4 +178,6 @@ U ovom slučaju, prikaz statističkih podataka u obliku liste (**ListModuleFragm
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/microbitkod.png">
 </figure>
-<p align="center"><i>Slika . Prikaz microbit koda</i></p>
+<p align="center"><i>Slika 17. Prikaz microbit koda</i></p>
+
+<p align="justify">Prikazani programski kod napravljen je korištenjem dostupnih programskih blokova koji funkcioniraju na način da dok je microbit uređaj uključen, šalje preko BLE URL koji se sastoji od podataka koji microbit očita sa ugrađenih senzora.<p/>
