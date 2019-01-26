@@ -180,4 +180,4 @@ U ovom slučaju, prikaz statističkih podataka u obliku liste (**ListModuleFragm
 </figure>
 <p align="center"><i>Slika 17. Prikaz microbit koda</i></p>
 
-<p align="justify">Prikazani programski kod napravljen je korištenjem dostupnih programskih blokova koji funkcioniraju na način da dok je microbit uređaj uključen, šalje preko BLE URL koji se sastoji od podataka koji microbit očita sa ugrađenih senzora.<p/>
+<p align="justify">Prikazani programski kod napravljen je korištenjem dostupnih programskih blokova koji funkcioniraju na način da dok je microbit uređaj uključen, šalje preko BLE URL koji se sastoji od podataka koji microbit očita sa ugrađenih senzora. Korišten je dostupan dodatak za rad s BLE tehnologijom i dodatak za čitanje podataka s analognih pinova. Blokovi koda su zapravo napisani u programskom jeziku JavaScript, te se primjer koda nalazi na GitHub stranici.<p/>
