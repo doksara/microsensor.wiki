@@ -11,10 +11,7 @@
 * [5. Dizajn arhitekture softvera](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#5-dizajn-arhitekture-softvera)
      * [5.1. Web servis](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#51-web-servis)
 * [6. Modularnost](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#6-modularnost)
-* [7. Modeliranje aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#7-modeliranje-aplikacije)
-     * [7.1. ERA model](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#71-era-model)
-     * [7.2. Mockup aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#72-mockup-aplikacije)
-* [8. Testiranje prijave](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#8-testiranje-prijave)
+* [7. Testiranje prijave](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#7-testiranje-prijave)
 
 
 # 1. Uvod
@@ -174,66 +171,8 @@ S ciljem implementacije programskog proizvoda sa čistom arhitekturom, prilikom 
 
 U ovom slučaju, prikaz statističkih podataka u obliku liste (**ListModuleFragment**) čini jedan modul, a prikaz statističkih podataka u obliku grafa (**GraphModuleFragment**) čini drugi modul. Na ovaj način sustav postaje slabo povezan (engl. _loose coupled_) jer komponente sustava nemaju puno znanja o drugim komponentama, te tako ne ovise previše jedna o drugoj. Svaki modul (komponenta) se tako može isključiti ili uključiti po potrebi. Nadalje, sustav je dostupan za proširenje pa se tako dodavanje novog prikaza statističkih podataka (npr. u obliku izvještaja) može izvesti jednostavnim kreiranjem novog modula te implementacijom sučelja (**Display Module**) koji **StatisticsViewFragment** zahtjeva.
 
-# 7. Modeliranje aplikacije
-<p align="justify">Kod modeliranja aplikacije koristit ćemo razne dijagrame i modele kako bi prikazali rad aplikacije i njenje funkcionalnosti, te ćemo ih detaljno analizirati i opisati.</p>
 
-## 7.1. ERA model
-<p align="justify">Prvi model kojeg ćemo opisati te čini osnovu aplikacije je ERA model. Za izradu ERA modela i cjelokupne baze podataka koristili smo MySQL Workbench.</p>
-
-<figure>
-  <img src="https://github.com/doksara/microsensor/blob/master/Images/era.png">
-</figure>
-<p align="center"><i>Slika 5. Prikaz ERA modela</i><p>
-
-<p align="justify">ERA model aplikacije sastoji se od osam entiteta: _kolegij_, _zgrada_, _korisnik_, _dvorana_, _mjerenje_, _raspored_, _prisutstvo_, _studenti_na_kolegiju_. Sve veze na modelu su 1:N.</p>
-
-<p align="justify">Tablica _korisnik_ sadrži atribute koji su vezani za korisnika. U tablicu spremamo ime, prezime, email i lozinku korisnika. Korisnika kreira referada kod upisa na fakultet. Nadalje, u tablicu _kolegij_ spremat ćemo nazive svih kolegija na fakultetu. U tablicu _prisustvo_ bilježit ćemo prisutnost korisnika (studenata) na predavanju, zapravo ćemo zapisati koji korisnik je bio na određenom kolegiju određenog datuma. Tablica _studenti_na_kolegiju_ sadrži popis studenata koji su bili prisutni na određenom kolegiju. Zapravo se radi o vanjskim ključevima na tablicu kolegij i tablicu korisnik. /p>
-
-<p align="justify">U tablicu _zgrada_ spremamo naziv zgrade, upravo zbog toga što fakultet može imati više zgrada u kojoj se održavaju predavanja. Tablica _dvorana_ služi nam za spremanje dvorana, te sadrži vanjski ključ na tablicu _zgrada_. U tablicu _raspored_ spremamo podatke o održavanju predavanja određenog kolegija (koji je ujedno i vanjski ključ na tablicu _kolegij_) u određenoj dvorani (koja je ujedno i vanjski ključ na tablicu _dvorana_) te sadrži podatke o vremenu predavanja. U tablicu _mjerenje_ zapisujemo podatke koje dobivamo iz senzorskih očitanja. Zapisivat ćemo temperaturu, vlagu zraka, jakost svjetlosti, datum te dvoranu na koju se odnose navedena senzorska očitanja. </p>
-
-## 7.2. Mockup aplikacije
-
-<div align="center">
-
-<figure>
-  <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Prijava.PNG">
-</figure>
-<p align="center"><i>Slika 6. Prikaz prijave u aplikaciju</i><p>
-
-
-
-<figure>
-  <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Izbornik.PNG">
-</figure>
-<p align="center"><i>Slika 7. Prikaz izbornika aplikacije</i><p>
-
-<p align="justify"> Pritiskom na gumb u gornjem lijevom kutu aplikacije otvara se glavni izbornik. Pomoću glavnog izbornika korisnik može birati između nekoliko ponuđenih opcija. Pritiskom na opciju „Prijava prisustva“  korisnik se prebacuje na novi ekran na kojem može prijaviti svoje prisustvo na nastavi, dok pritiskom na opciju „Statistički podaci“ korisnik dobije uvid u statističke podatke o svim mjerenim vremenskim podacima. Također je dostupna opcija odjave iz aplikacije.</p>
-
-<figure>
-  <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/newPrijava_prisustva.PNG">
-</figure>
-<p align="center"><i>Slika 8. Prikaz prijave prisutstva</i><p>
-
-<p align="justify"> Kada korisnik odabere opciju „Prijava prisustva“ aplikacija automatski dohvaća podatke o kolegiju na kojem student želi zabilježiti svoje prisustvo, odnosno podatke o dvorani u kojoj se trenutno održava isti kolegij. Pritiskom na gumb „Prijavi se“ korisnik izvršava prijavu prisustva. </p>
-
-<figure>
-  <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Realni_podaci.PNG">
-</figure>
-<p align="center"><i>Slika 9. Prikaz realnih podataka senzora</i><p>
-<figure>
-
-<p align="justify"> Na glavnom zaslonu aplikacije korisnik ima uvid u nekoliko podataka koji su dohvaćeni s micro:bit senzora. Podaci su mjereni u realnom vremenu unutar neke od prostorija fakulteta (na primjeru Dvorana 10), a na aplikaciji su prikazani sljedeći podaci: temperatura zraka, vlaga zraka, jačina svjetlosti. </p>
-
-
-  <img align="center" src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Statisti%C4%8Dki_podaci.PNG">
-</figure>
-<p align="center"><i>Slika 10. Prikaz statističkih podataka senzora</i><p>
-
-<p align="justify"> Odabirom opcije „Statistički podaci“ na glavnom izborniku aplikacije korisnik dobiva uvid u podatke mjerene u nekom prošlom vremenu. Na primjeru zaslona aplikacije vidljivi su podaci mjereni u protekla četiri dana, odnosno dnevne varijacije između temperature i vlage zraka, te jačine svjetlosti. Putem jednostavnog grafa vizualno su prikazane razlike između izmjerenih temperatura zraka za neko prošlo vrijeme, u ovom slučaju za period od četiri dana.</p>
-
-</div>
-
-# 8. Testiranje prijave
+# 7. Testiranje prijave
 
 <p align="justify">Korisnik koji postoji u bazi podataka:<br>
 Email: admin@foi.hr<br>
