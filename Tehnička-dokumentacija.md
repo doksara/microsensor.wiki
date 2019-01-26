@@ -53,7 +53,27 @@
 
 * Sustav za mjerenje i prikaz podataka u realnom vremenu
      * Nakon prijave u aplikaciju, korisnik ima pregled u podatke očitane sa raznih senzora u realnom vremenu. 
+<div align="center">
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/Mjerenje%20podataka.png">
+</figure>
+<p align="center"><i>Slika 4. Prikaz fragmenta ERA modela za funkcionalnost prikaza realnih podataka</i></p>
+</div>
 
+<div align="center">
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Realni_podaci.PNG">
+</figure>
+<p align="center"><i>Slika 5. Prikaz Mockup-a za funkcionalnost prikaza realnih podataka</i></p>
+</div>
+
+<div align="center">
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/UseCasePodaci.jpg">
+</figure>
+<p align="center"><i>Slika 6. Prikaz Use Case dijagrama za funkcionalnost prijave</i></p>
+</div>
+<p align="justify"> Korisnici aplikacije (studenti) prijavljuju se pomoću svog AAI@EduHr elektroničkog identiteta. Nakon unosa korisničke oznake i lozinke, te pritiska na gumb prijave, aplikacija korisnika prebacuje na glavni zaslon aplikacije. </p>
 
 * Sustav za statistički prikaz podataka
      * Nakon prijave u aplikaciju, korisnik ima pregled u statističke podatke očitane sa raznih senzora kroz određeno razdoblje.
