@@ -109,7 +109,7 @@
 
 <div align="center">
 <figure>
-  <img src="https://github.com/doksara/microsensor/blob/master/Images/UseCasePodaci.jpg">
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/UseCasePrisutstvoPrijava.jpg">
 </figure>
 <p align="center"><i>Slika 10. Prikaz Use Case dijagrama za funkcionalnost prijave prisutstva</i></p>
 </div>
