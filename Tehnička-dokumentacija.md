@@ -166,6 +166,17 @@ na koju se šalju HTTP zahtjevi kako bi se ostvarila komunikacija. HTTP zahtjevi
 
 ## 5.2. Dijagrami klasa
 
+
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/Class1.jpeg">
+</figure>
+<p align="center"><i>Slika 15. Prikaz dijagrama klasa mogula app</i></p>
+
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/Class2.jpeg">
+</figure>
+<p align="center"><i>Slika 16. Prikaz dijagrama klasa modula webservice</i></p>
+
 # 6. Modularnost
 S ciljem implementacije programskog proizvoda sa čistom arhitekturom, prilikom razvoja funkcionalnosti 'Prikaz statističkih podataka' korišten je princip modularnosti. Sukladno tome, svaki način prikaza statističkih podataka biti će izdvojen kao zaseban modul (komponenta). 
 
@@ -181,6 +192,6 @@ U ovom slučaju, prikaz statističkih podataka u obliku liste (**ListModuleFragm
 <figure>
   <img src="https://github.com/doksara/microsensor/blob/master/Images/microbitkod.png">
 </figure>
-<p align="center"><i>Slika 17. Prikaz microbit koda</i></p>
+<p align="center"><i>Slika 18. Prikaz microbit koda</i></p>
 
 <p align="justify">Prikazani programski kod napravljen je korištenjem dostupnih programskih blokova koji funkcioniraju na način da dok je microbit uređaj uključen, šalje preko BLE URL koji se sastoji od podataka koji microbit očita sa ugrađenih senzora. Korišten je dostupan dodatak za rad s BLE tehnologijom i dodatak za čitanje podataka s analognih pinova. Blokovi koda su zapravo napisani u programskom jeziku JavaScript, te se primjer koda nalazi na GitHub stranici.<p/>
