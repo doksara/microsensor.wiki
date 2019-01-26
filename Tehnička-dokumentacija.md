@@ -78,11 +78,11 @@
 <p align="justify"> Na glavnom zaslonu aplikacije korisnik ima uvid u nekoliko podataka koji su dohvaćeni s micro:bit senzora. Podaci su mjereni u realnom vremenu unutar neke od prostorija fakulteta (na primjeru Dvorana 10), a na aplikaciji su prikazani sljedeći podaci: temperatura zraka, vlaga zraka, jačina svjetlosti. </p>
 
 * Sustav za statistički prikaz podataka
-     * Nakon prijave u aplikaciju, korisnik ima pregled u statističke podatke očitane sa raznih senzora kroz određeno razdoblje.
+     * Nakon prijave u aplikaciju, korisnik ima pregled u statističke podatke očitane sa raznih senzora kroz određeno razdoblje. Kako je prikaz statističkih podataka usko povezan s prikazom realnih podataka, nepotrebno je ponavljati prikaz dijagrama.
 
 <div align="center">
 <figure>
-  <img src="https://github.com/doksara/microsensor/blob/master/Images/UseCasePodaci.jpg">
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Statisti%C4%8Dki_podaci.PNG">
 </figure>
 <p align="center"><i>Slika 7. Prikaz Mockup-a za funkcionalnost prikaza statističkih podataka</i></p>
 </div>
@@ -90,6 +90,30 @@
 
 * Sustav za prijavu prisutnosti na predavanju
      * Nakon prijave u aplikaciju, sustav dohvaća podatke sa senzora, točnije, u kojoj dvorani se nalazi, te korisnik može prijaviti svoju prisutnost na predavanju u dvorani u kojoj se nalazi.
+
+<div align="center">
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/Prusutstvo%20na%20kolegiju.png">
+</figure>
+<p align="center"><i>Slika 8. Prikaz fragmenta ERA modela za funkcionalnost prijave prisutstva</i></p>
+</div>
+
+<p align="justify">U tablicu _prisustvo_ bilježit ćemo prisutnost korisnika (studenata) na predavanju, zapravo ćemo zapisati koji korisnik je bio na određenom kolegiju određenog datuma. Tablica _studenti_na_kolegiju_ sadrži popis studenata koji su bili prisutni na određenom kolegiju. Zapravo se radi o vanjskim ključevima na tablicu kolegij i tablicu korisnik. Kako je prethodno navedeno, u tablicu _zgrada_ spremamo naziv zgrade, upravo zbog toga što fakultet može imati više zgrada u kojoj se održavaju predavanja. Tablica _dvorana_ služi nam za spremanje dvorana, te sadrži vanjski ključ na tablicu _zgrada_. U tablicu _raspored_ spremamo podatke o održavanju predavanja određenog kolegija (koji je ujedno i vanjski ključ na tablicu _kolegij_) u određenoj dvorani (koja je ujedno i vanjski ključ na tablicu _dvorana_) te sadrži podatke o vremenu predavanja. </p>
+
+<div align="center">
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/Mockup/Prijava_prisustva.PNG">
+</figure>
+<p align="center"><i>Slika 9. Prikaz Mockup-a za funkcionalnost prijave prisutstva</i></p>
+</div>
+
+<div align="center">
+<figure>
+  <img src="https://github.com/doksara/microsensor/blob/master/Images/UseCasePodaci.jpg">
+</figure>
+<p align="center"><i>Slika 10. Prikaz Use Case dijagrama za funkcionalnost prijave prisutstva</i></p>
+</div>
+<p align="justify"> Kada korisnik odabere opciju „Prijava prisustva“ aplikacija automatski dohvaća podatke o kolegiju na kojem student želi zabilježiti svoje prisustvo, odnosno podatke o dvorani u kojoj se trenutno održava isti kolegij. Pritiskom na gumb „Prijavi se“ korisnik izvršava prijavu prisustva. </p>
 
 
 # 3. Nefunkcionalni zahtjevi
