@@ -11,8 +11,7 @@
 * [5. Dizajn arhitekture softvera](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#5-dizajn-arhitekture-softvera)
      * [5.1. Web servis](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#51-web-servis)
 * [6. Modularnost](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#6-modularnost)
-* [7. Testiranje prijave](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#7-testiranje-prijave)
-
+* [7. Microbit kod](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#7-testiranje-prijave)
 
 # 1. Uvod
 <p align="justify">U ovome dokumentu opisat ćemo specifikaciju softverskih zahtjeva. Softver bi omogućio pregled podataka kao što su temperatura, vlaga zraka i količina svjetlosti u dvorani. Korisnici softvera imali bi uvid u podatke u realnom vremenu, ali i statističke podatke. Uz pomoć sustava, korisnik može prijaviti svoju prisutnost na predavanju u određenoj dvorani u kojoj se nalazi.</p>
@@ -172,10 +171,4 @@ S ciljem implementacije programskog proizvoda sa čistom arhitekturom, prilikom 
 U ovom slučaju, prikaz statističkih podataka u obliku liste (**ListModuleFragment**) čini jedan modul, a prikaz statističkih podataka u obliku grafa (**GraphModuleFragment**) čini drugi modul. Na ovaj način sustav postaje slabo povezan (engl. _loose coupled_) jer komponente sustava nemaju puno znanja o drugim komponentama, te tako ne ovise previše jedna o drugoj. Svaki modul (komponenta) se tako može isključiti ili uključiti po potrebi. Nadalje, sustav je dostupan za proširenje pa se tako dodavanje novog prikaza statističkih podataka (npr. u obliku izvještaja) može izvesti jednostavnim kreiranjem novog modula te implementacijom sučelja (**Display Module**) koji **StatisticsViewFragment** zahtjeva.
 
 
-# 7. Testiranje prijave
-
-<p align="justify">Korisnik koji postoji u bazi podataka:<br>
-Email: admin@foi.hr<br>
-Password: admin<br>
-
-Zbog različitih postavki operacijskog sustava nekada se zabranjuje pozivanje web servisa putem HTTP veze pa se pojavi error: java.net.UnknownServiceException: CLEARTEXT communication to airmicrosensor.000webhostapp.com not permitted by network security policy. Zbog toga je unutar AndroidManifest.xml potrebno unutar oznake application dodati android:usesCleartextTraffic="true".</p>
+# 7. Microbit kod
