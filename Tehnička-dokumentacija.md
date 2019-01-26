@@ -6,7 +6,6 @@
 # Sadržaj
 * [1. Uvod](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#1-uvod)
 * [2. Funkcionalni zahtjevi](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#2-funkcionalni-zahtjevi)
-* [3. Korisnički zahtjevi](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#3-korisni%C4%8Dki-zahtjevi)
 * [4. Nefunkcionalni zahtjevi](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#4-nefunkcionalni-zahtjevi)
 * [5. Ograničenja](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#4-ograni%C4%8Denja)
 * [6. Dizajn arhitekture softvera](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#5-dizajn-arhitekture-softvera)
@@ -34,19 +33,16 @@
 * Sustav za prijavu prisutnosti na predavanju
      * Nakon prijave u aplikaciju, sustav dohvaća podatke sa senzora, točnije, u kojoj dvorani se nalazi, te korisnik može prijaviti svoju prisutnost na predavanju u dvorani u kojoj se nalazi.
 
-# 3. Korisnički zahtjevi
 
-<p align="justify">Za korištenje aplikacije Micro:sensor potreban je mobilni uređaj sa Bluetooth tehnologijom, te pristup internetu.</p>
-
-# 4. Nefunkcionalni zahtjevi
+# 3. Nefunkcionalni zahtjevi
 
 <p align="justify"> Nefunkcionalni zahtjevi zapravo su opisnici sustava. Oni moraju biti potpuni i konzistentni kako nebi došlo do raznih poteškoća u radu aplikacije. Razlikujemo tri tipa nefunkcionalnih zahtjeva, a to su zahtjevi programskog produkta, organizacijski zahtjevi i vanjski zahtjevi. <ul>Zahtjevi programskog produkta su: <li>Sustav mora raditi na Android operativnom sustavu</li><li>Sustav mora imati vrijeme odaziva manje od 3 sekunde</li><li>Sustav mora biti spojen na internet</li><li>Sustav mora biti stalno dostupan</li><li>Sustav mora posjedovati Bluetooth</li></ul> <ul>Organizacijski zahtjevi su: <li>Korištenje micro:bit-a</li><li>Korištenje podataka s micro:bita na mobilnom uređaju</li></ul><ul>Vanjski zahtjevi su: <li>Sustav mora biti siguran</li><li>Sustav mora održavati privatnost podataka</li></ul></p></p>
 
-# 5. Ograničenja
+# 4. Ograničenja
 
 <p align="justify">Aplikacija je vezana samo uz Android tehnologiju i za njeno korištenje potrebno je imati minimalnu verziju sustava Android 7.0 Nougat (SDK 24). Isto tako, aplikacija je namijenjena korištenju na fakultetima, pa je za prijavu u aplikaciju potrebno imati AAI@EduHR korisnički račun.</p>
 
-# 6. Dizajn arhitekture softvera
+# 5. Dizajn arhitekture softvera
 
 <p align="justify">Slika prikazuje višu razinu arhitekture sustava u kojem aplikacija Microsensor radi, te prikazuje poveznice između arhitekturalnih jedinica. Kako bi aplikacija nesmetano mogla raditi potrebno je biti povezan na internet iz razloga što se baza podataka nalazi na udaljenom web poslužitelju. Komunikacija između između mobilnog i microbit uređaja se ostvaruje putem bluetooth tehnologije, gdje je microbit uređaj postavljen u "beacon" modu, tj. odašilje podatke svim uređajima u blizini. Baza podataka je implementirana u MySQL sustavu za upravljanje bazom podataka, a hostana je na besplatnom hosting sustavu 000webhost.com </p><br>
 
