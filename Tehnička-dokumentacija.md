@@ -202,10 +202,10 @@ U ovom slučaju, prikaz statističkih podataka u obliku liste (**ListModuleFragm
 
 <ul>Korisnici koji postoje u bazi podataka: 
 <li>Korisnik 1:</li>
-Email: admin@foi.hr 
+Email: admin@foi.hr <br>
 Password: admin
 <li>Korisnik 2:</li>
-Email: dbaricevi@foi.hr 
+Email: dbaricevi@foi.hr <br>
 Password: bratic
 </ul>
 <p align="justify">Zbog različitih postavki operacijskog sustava nekada se zabranjuje pozivanje web servisa putem HTTP veze pa se pojavi error: java.net.UnknownServiceException: CLEARTEXT communication to airmicrosensor.000webhostapp.com not permitted by network security policy. Zbog toga je unutar AndroidManifest.xml potrebno unutar oznake application dodati android:usesCleartextTraffic="true".<p/>
