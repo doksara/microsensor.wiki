@@ -208,4 +208,4 @@ Password: admin
 Email: dbaricevi@foi.hr <br>
 Password: bratic
 </ul>
-<p align="justify">Zbog različitih postavki operacijskog sustava nekada se zabranjuje pozivanje web servisa putem HTTP veze pa se pojavi error: java.net.UnknownServiceException: CLEARTEXT communication to airmicrosensor.000webhostapp.com not permitted by network security policy. Zbog toga je unutar AndroidManifest.xml potrebno unutar oznake application dodati android:usesCleartextTraffic="true".<p/>
+<p align="justify">Važno je napomenuti kako testiranje aplikacije nije moguće izvesti preko Android simulatora, zbog toga što ne podržava Bluetooth povezanost. Tako da je za testiranje potrebno koristiti mobilni uređaj.<p/>
