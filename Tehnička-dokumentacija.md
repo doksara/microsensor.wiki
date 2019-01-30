@@ -2,6 +2,7 @@
 - Trello | [Management Board](https://trello.com/b/Qm5LqJyq/management-board)
 - GitHub repozitorij | [microsensor](https://github.com/doksara/microsensor) 
 - Github | [Sonarqube reports](https://github.com/doksara/microsensor/wiki/Sonarqube-reports)
+- Postman | [API dokumentacija](https://documenter.getpostman.com/view/6500598/RztkPVXv?fbclid=IwAR1Ry0Wa1obQ5yAJi1IC9gGyDT9LsiygV8zehqf_B7drFUKgPHzuJhs32hU)
 
 # Sadržaj
 * [1. Uvod](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#1-uvod)
