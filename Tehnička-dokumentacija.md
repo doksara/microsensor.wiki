@@ -208,4 +208,4 @@ Password: admin
 Email: dbaricevi@foi.hr <br>
 Password: bratic
 </ul>
-<p align="justify">Važno je napomenuti kako testiranje aplikacije nije moguće izvesti preko Android simulatora, zbog toga što ne podržava Bluetooth povezanost. Tako da je za testiranje potrebno koristiti mobilni uređaj.<p/>
+<p align="justify">Važno je napomenuti kako testiranje aplikacije nije moguće izvesti preko Android simulatora, zbog toga što ne podržava Bluetooth povezanost. Tako da je za testiranje potrebno koristiti Android mobilni uređaj.<p/>
