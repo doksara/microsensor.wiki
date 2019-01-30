@@ -3,6 +3,7 @@
 - GitHub repozitorij | [microsensor](https://github.com/doksara/microsensor) 
 - Github | [Sonarqube reports](https://github.com/doksara/microsensor/wiki/Sonarqube-reports)
 - Postman | [API dokumentacija](https://documenter.getpostman.com/view/6500598/RztkPVXv?fbclid=IwAR1Ry0Wa1obQ5yAJi1IC9gGyDT9LsiygV8zehqf_B7drFUKgPHzuJhs32hU)
+- Javadoc | [Dokumentacija](http://35.204.146.190/Javadoc/?fbclid=IwAR0W1674znO653JeL2M94xeP3QaLD700L8l5uwtwLy6y-YtMcqsb7AfNdrk)
 
 # Sadržaj
 * [1. Uvod](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#1-uvod)
