@@ -9,8 +9,7 @@
 * [3. Nefunkcionalni zahtjevi](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#3-nefunkcionalni-zahtjevi)
 * [4. Ograničenja](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#4-ograni%C4%8Denja)
 * [5. Dizajn arhitekture softvera](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#5-dizajn-arhitekture-softvera)
-     * [5.1. Web servis](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#51-web-servis)
-     * [5.2. Dijagrami klasa](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#52-dijagrami-klasa)
+     * [5.1. Dijagrami klasa](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#51-dijagrami-klasa)
 * [6. Modularnost](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#6-modularnost)
 * [7. Microbit kod](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#7-microbit-kod)
 * [8. Pokretanje aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#8-pokretanje-aplikacije)
@@ -150,23 +149,7 @@
 
 </div>
 
-## 5.1. WEB servis
-<p align="justify">Svi podaci koje aplikacija dohvaća sa microbita pohranjuju se u bazu podataka koja se nalazi na udaljenom serveru. S obzirom da je arhitektura sustava takva da se ne koristi lokalna baza podataka na mobilnom uređaju, kako bi se ostvarilo slanje podataka s mobilnog uređaja u bazu podataka implementirat će se web servisi koji će omogućiti slanje i čitanje podataka iz baze. WEB servis je skripta koja je pohranjena na poslužitelju se odgovarajućom URL adresom 
-na koju se šalju HTTP zahtjevi kako bi se ostvarila komunikacija. HTTP zahtjevi se iz android aplikacije šalju koristeći Retrofit. Nakon što skripta primi HTTP zahtjev izvrše se određeni upiti nad bazom podataka te se isti podaci vraćaju natrag mobilnoj aplikaciji u JSON obliku. Sve skripte web servisa biti će napisane u PHP programskom jeziku. Za svaku pojedinu aktivnost bit će napravljena poseban skripta, premda je moguće staviti i sve u jednu, ali zbog preglednosti će biti razdvojene. Trenutno nakon prvog sprinta kreirana je klasa koja omogućuje povezivanje na bazu podataka, te izvršavanje select, insert, update i delete upita. Kako je u prvom sprintu napravljena samo funkcionalnost prijave implementirana je skripta provjeraPrijave.php koja prima email i lozinku korisnika koji se prijavljuje, a zatim provjerava postoji li takav korisnik u bazi. Interno je u timu dogovoreno da je struktura JSON odgovora sljedeća:</p>
-
-<figure>
-  <img src="https://i.imgur.com/31cPyPx.png">
-</figure>
-<p align="center"><i>Slika 13. Struktura JSON odgovora web servisa</i></p>
-
-<p align="justify">U navedenom JSON formatu success je 0 ako je neuspješno izvršen HTTP poziv (pogrešni parametri ili nema podataka), a 1 je ukoliko JSON sadrži neke podatke. Message opisuje odgovor, dok data sadrži podatke koji su rezultat upita u bazi. Npr. kod provjere prijave ako je se korisnik uspješno prijavio JSON u data polju sadrži ime, prezime, email i id korisnika, dok je u ostalim slučajevima polje data prazno.</p>
-
-<figure>
-  <img src="https://github.com/doksara/microsensor/blob/master/Images/provjeraPrijaveWEBServis.png">
-</figure>
-<p align="center"><i>Slika 14. Prikaz odgovora web servisa kod uspješne prijave</i></p>
-
-## 5.2. Dijagrami klasa
+## 5.1. Dijagrami klasa
 
 
 <figure>
