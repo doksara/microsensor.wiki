@@ -13,6 +13,8 @@
      * [5.2. Dijagrami klasa](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#52-dijagrami-klasa)
 * [6. Modularnost](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#6-modularnost)
 * [7. Microbit kod](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#7-microbit-kod)
+* [8. Pokretanje aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#7-microbit-kod)
+
 
 # 1. Uvod
 <p align="justify">U ovome dokumentu opisat ćemo specifikaciju softverskih zahtjeva. Softver bi omogućio pregled podataka kao što su temperatura, vlaga zraka i količina svjetlosti u dvorani. Korisnici softvera imali bi uvid u podatke u realnom vremenu, ali i statističke podatke. Uz pomoć sustava, korisnik može prijaviti svoju prisutnost na predavanju u određenoj dvorani u kojoj se nalazi.</p>
@@ -195,3 +197,5 @@ U ovom slučaju, prikaz statističkih podataka u obliku liste (**ListModuleFragm
 <p align="center"><i>Slika 18. Prikaz microbit koda</i></p>
 
 <p align="justify">Prikazani programski kod napravljen je korištenjem dostupnih programskih blokova koji funkcioniraju na način da dok je microbit uređaj uključen, šalje preko BLE URL koji se sastoji od podataka koji microbit očita sa ugrađenih senzora. Korišten je dostupan dodatak za rad s BLE tehnologijom i dodatak za čitanje podataka s analognih pinova. Blokovi koda su zapravo napisani u programskom jeziku JavaScript, te se primjer koda nalazi na GitHub stranici.<p/>
+
+# 8. Pokretanje aplikacije
