@@ -174,7 +174,7 @@ U ovom slučaju, prikaz statističkih podataka u obliku liste (**ListModuleFragm
 
 ![Modularnost](https://i.imgur.com/3wiNTMd.png)
 
-Princip modularnosti smo također koristili i kod funkcionalnosti 'Prijava prisustva'. Naime, korisnik svoje prisustvo na nastavi može prijaviti korištenjem jednog od tri dostupna modula (komponente). Jedan modul čini prijava prisustva pomoću skeniranja QR koda (QRCodeModuleFragment) kojeg korisnik dobije. Drugi modul omogućuje prijavu pristupa pomoću unosa koda (CodeModuleFragment) kojeg korisnik dobije neposredno prije prijave, dok treći modul čini prijavu prisustva pomoću četveroznamenkastog PIN-a (PinAttendanceFragment). Moguća je nadogradnja sustava putem proizvoljnog četvrtog modula za prijavu prisustva pomoću implementacije AttendanceModule sučelja kojeg FormAttendanceSubmission zahtjeva.
+Princip modularnosti smo također koristili i kod funkcionalnosti 'Prijava prisustva'. Naime, korisnik svoje prisustvo na nastavi može prijaviti korištenjem jednog od tri dostupna modula (komponente). Jedan modul čini prijava prisustva pomoću skeniranja QR koda (**QRCodeModuleFragment**) kojeg korisnik dobije. Drugi modul omogućuje prijavu pristupa pomoću unosa koda (**CodeModuleFragment**) kojeg korisnik dobije neposredno prije prijave, dok treći modul čini prijavu prisustva pomoću četveroznamenkastog PIN-a (**PinAttendanceFragment**). Moguća je nadogradnja sustava putem proizvoljnog četvrtog modula za prijavu prisustva pomoću implementacije **AttendanceModule** sučelja kojeg **FormAttendanceSubmission** zahtjeva.
 
 
 # 7. Microbit kod
@@ -197,7 +197,7 @@ Princip modularnosti smo također koristili i kod funkcionalnosti 'Prijava prisu
 <br>
 <br>
 <p align="justify">
-Kako micro:bit nema ugrađen vlastiti senzor za potrebe mjerenja vlage zraka, koristili smo nadogradnju putem DHT22 senzora za mjerenje vlage. Senzor se s micro:bit-om povezuje pomoću posebne ploče (**Edge Connector Breakout Board**) na koju se priključuju tri žice. Žice je potrebno priključiti na pinove: nula, 3V (volta) i uzemljenje. Za potpun rad senzora također je potrebno koristiti otpornik koji se postavlja između senzora i micro:bit-a, odnosno na pinove nula i 3V.<p/>
+Kako micro:bit nema ugrađen vlastiti senzor za potrebe mjerenja vlage zraka, koristili smo nadogradnju putem DHT22 senzora za mjerenje vlage. Senzor se s micro:bit-om povezuje pomoću posebne ploče (Edge Connector Breakout Board) na koju se priključuju tri žice. Žice je potrebno priključiti na pinove: nula, 3V (volta) i uzemljenje. Za potpun rad senzora također je potrebno koristiti otpornik koji se postavlja između senzora i micro:bit-a, odnosno na pinove nula i 3V.<p/>
 
 # 9. Pokretanje aplikacije
 
