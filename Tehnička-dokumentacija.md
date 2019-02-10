@@ -14,7 +14,8 @@
      * [5.1. Dijagrami klasa](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#51-dijagrami-klasa)
 * [6. Modularnost](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#6-modularnost)
 * [7. Microbit kod](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#7-microbit-kod)
-* [8. Pokretanje aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#8-pokretanje-aplikacije)
+* [8. Microbit - shema - DHT22](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#8-microbit-shema-dht22)
+* [9. Pokretanje aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#8-pokretanje-aplikacije)
 
 
 # 1. Uvod
@@ -183,7 +184,14 @@ U ovom slučaju, prikaz statističkih podataka u obliku liste (**ListModuleFragm
 
 <p align="justify">Prikazani programski kod napravljen je korištenjem dostupnih programskih blokova koji funkcioniraju na način da dok je microbit uređaj uključen, šalje preko BLE URL koji se sastoji od podataka koji microbit očita sa ugrađenih senzora. Korišten je dostupan dodatak za rad s BLE tehnologijom i dodatak za čitanje podataka s analognih pinova. Blokovi koda su zapravo napisani u programskom jeziku JavaScript, te se primjer koda nalazi na GitHub stranici.<p/>
 
-# 8. Pokretanje aplikacije
+# 9. Pokretanje aplikacije
+
+<figure>
+  <img src="https://trello-attachments.s3.amazonaws.com/5be9d1212f03547add53bf62/5be9da692b2f552b9b4e944e/27950ca28a830861cef3d73559ec4af7/DHT22FullCircuit.jpg">
+</figure>
+<p align="center"><i>Slika 18. Shema spajanja DHT22 senzora na microbit</i></p>
+
+# 9. Pokretanje aplikacije
 
 <ul>Korisnici koji postoje u bazi podataka: 
 <li>Korisnik 1:</li>
