@@ -114,7 +114,7 @@
 </figure>
 <p align="center"><i>Slika 10. Prikaz Use Case dijagrama za funkcionalnost prijave prisutstva</i></p>
 </div>
-<p align="justify"> Kada korisnik odabere opciju „Prijava prisustva“ aplikacija automatski dohvaća podatke o kolegiju na kojem student želi zabilježiti svoje prisustvo, odnosno podatke o dvorani u kojoj se trenutno održava isti kolegij. Pritiskom na gumb „Prijavi se“ korisnik izvršava prijavu prisustva. </p>
+<p align="justify"> Kada korisnik odabere opciju „Prijava prisustva“ aplikacija automatski dohvaća podatke o kolegiju na kojem student želi zabilježiti svoje prisustvo, odnosno podatke o dvorani u kojoj se trenutno održava isti kolegij. Naime, potrebno je potvrditi svoje prisutstvo u dvorani, bilo danim QR kodom od profesora, četveroznamenkastim kodom ili unosom PIN-a. Nakon što je unesen validan kod za predavanje, pritiskom na gumb „Prijavi se“ korisnik izvršava prijavu prisustva. </p>
 
 
 # 3. Nefunkcionalni zahtjevi
