@@ -184,7 +184,7 @@ U ovom slučaju, prikaz statističkih podataka u obliku liste (**ListModuleFragm
 
 <p align="justify">Prikazani programski kod napravljen je korištenjem dostupnih programskih blokova koji funkcioniraju na način da dok je microbit uređaj uključen, šalje preko BLE URL koji se sastoji od podataka koji microbit očita sa ugrađenih senzora. Korišten je dostupan dodatak za rad s BLE tehnologijom i dodatak za čitanje podataka s analognih pinova. Blokovi koda su zapravo napisani u programskom jeziku JavaScript, te se primjer koda nalazi na GitHub stranici.<p/>
 
-# 9. Pokretanje aplikacije
+# 8. Microbit - shema - DHT22
 
 <figure>
   <img src="https://trello-attachments.s3.amazonaws.com/5be9d1212f03547add53bf62/5be9da692b2f552b9b4e944e/27950ca28a830861cef3d73559ec4af7/DHT22FullCircuit.jpg">
