@@ -172,6 +172,10 @@ S ciljem implementacije programskog proizvoda sa čistom arhitekturom, prilikom 
 
 U ovom slučaju, prikaz statističkih podataka u obliku liste (**ListModuleFragment**) čini jedan modul, a prikaz statističkih podataka u obliku grafa (**GraphModuleFragment**) čini drugi modul. Na ovaj način sustav postaje slabo povezan (engl. _loose coupled_) jer komponente sustava nemaju puno znanja o drugim komponentama, te tako ne ovise previše jedna o drugoj. Svaki modul (komponenta) se tako može isključiti ili uključiti po potrebi. Nadalje, sustav je dostupan za proširenje pa se tako dodavanje novog prikaza statističkih podataka (npr. u obliku izvještaja) može izvesti jednostavnim kreiranjem novog modula te implementacijom sučelja (**Display Module**) koji **StatisticsViewFragment** zahtjeva.
 
+![Modularnost](https://i.imgur.com/3wiNTMd.png)
+
+Princip modularnosti smo također koristili i kod funkcionalnosti 'Prijava prisustva'. Naime, korisnik svoje prisustvo na nastavi može prijaviti korištenjem jednog od tri dostupna modula (komponente). Jedan modul čini prijava prisustva pomoću skeniranja QR koda (QRCodeModuleFragment) kojeg korisnik dobije. Drugi modul omogućuje prijavu pristupa pomoću unosa koda (CodeModuleFragment) kojeg korisnik dobije neposredno prije prijave, dok treći modul čini prijavu prisustva pomoću četveroznamenkastog PIN-a (PinAttendanceFragment). Moguća je nadogradnja sustava putem proizvoljnog četvrtog modula za prijavu prisustva pomoću implementacije AttendanceModule sučelja kojeg FormAttendanceSubmission zahtjeva.
+
 
 # 7. Microbit kod
 
@@ -189,6 +193,11 @@ U ovom slučaju, prikaz statističkih podataka u obliku liste (**ListModuleFragm
 <figure>
   <img src="https://trello-attachments.s3.amazonaws.com/5be9d1212f03547add53bf62/5be9da692b2f552b9b4e944e/27950ca28a830861cef3d73559ec4af7/DHT22FullCircuit.jpg">
 </figure>
+
+<br>
+<br>
+<p align="justify">
+Kako micro:bit nema ugrađen vlastiti senzor za potrebe mjerenja vlage zraka, koristili smo nadogradnju putem DHT22 senzora za mjerenje vlage. Senzor se s micro:bit-om povezuje pomoću posebne ploče (**Edge Connector Breakout Board**) na koju se priključuju tri žice. Žice je potrebno priključiti na pinove: nula, 3V (volta) i uzemljenje. Za potpun rad senzora također je potrebno koristiti otpornik koji se postavlja između senzora i micro:bit-a, odnosno na pinove nula i 3V.<p/>
 
 # 9. Pokretanje aplikacije
 
