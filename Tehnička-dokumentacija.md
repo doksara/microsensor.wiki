@@ -14,7 +14,7 @@
      * [5.1. Dijagrami klasa](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#51-dijagrami-klasa)
 * [6. Modularnost](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#6-modularnost)
 * [7. Microbit kod](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#7-microbit-kod)
-* [8. Microbit - shema - DHT22](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#8-microbit-shema-dht22)
+* [8. Microbit shema DHT22](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#8-microbit-shema-dht22)
 * [9. Pokretanje aplikacije](https://github.com/doksara/microsensor/wiki/Tehni%C4%8Dka-dokumentacija#8-pokretanje-aplikacije)
 
 
