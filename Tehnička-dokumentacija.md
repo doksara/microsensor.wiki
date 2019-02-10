@@ -189,7 +189,6 @@ U ovom slučaju, prikaz statističkih podataka u obliku liste (**ListModuleFragm
 <figure>
   <img src="https://trello-attachments.s3.amazonaws.com/5be9d1212f03547add53bf62/5be9da692b2f552b9b4e944e/27950ca28a830861cef3d73559ec4af7/DHT22FullCircuit.jpg">
 </figure>
-<p align="center"><i>Slika 18. Shema spajanja DHT22 senzora na microbit</i></p>
 
 # 9. Pokretanje aplikacije
 
